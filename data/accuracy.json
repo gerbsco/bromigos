@@ -9401,7 +9401,7 @@
       },
       "15818": {
         "pos": "WR",
-        "espn": 4.7,
+        "espn": 4.6,
         "sleeper": 4.2,
         "actual": null
       },
@@ -9413,8 +9413,8 @@
       },
       "16737": {
         "pos": "WR",
-        "espn": 11.3,
-        "sleeper": 10.5,
+        "espn": 11,
+        "sleeper": 10.3,
         "actual": null
       },
       "17372": {
@@ -9438,31 +9438,31 @@
       "2976212": {
         "pos": "WR",
         "espn": 10.7,
-        "sleeper": 10.8,
+        "sleeper": 11,
         "actual": null
       },
       "3040151": {
         "pos": "TE",
-        "espn": 10.4,
-        "sleeper": 8.8,
+        "espn": 10.1,
+        "sleeper": 8.7,
         "actual": null
       },
       "3042519": {
         "pos": "RB",
         "espn": 9.5,
-        "sleeper": 10.1,
+        "sleeper": 10,
         "actual": null
       },
       "3043078": {
         "pos": "RB",
-        "espn": 13.5,
+        "espn": 13.6,
         "sleeper": 13.2,
         "actual": null
       },
       "3046439": {
         "pos": "TE",
         "espn": 5.6,
-        "sleeper": 8,
+        "sleeper": 8.1,
         "actual": null
       },
       "3046779": {
@@ -9473,8 +9473,8 @@
       },
       "3054850": {
         "pos": "RB",
-        "espn": 4.2,
-        "sleeper": 4.6,
+        "espn": 5.2,
+        "sleeper": 6.8,
         "actual": null
       },
       "3116165": {
@@ -9485,14 +9485,14 @@
       },
       "3116389": {
         "pos": "RB",
-        "espn": 7.8,
+        "espn": 8.2,
         "sleeper": 8.8,
         "actual": null
       },
       "3117251": {
         "pos": "RB",
-        "espn": 16.6,
-        "sleeper": 15.3,
+        "espn": 16.2,
+        "sleeper": 15.1,
         "actual": null
       },
       "3121023": {
@@ -9501,22 +9501,16 @@
         "sleeper": 8.8,
         "actual": null
       },
-      "3122840": {
-        "pos": "QB",
-        "espn": 20.2,
-        "sleeper": 15.7,
-        "actual": null
-      },
       "3124679": {
         "pos": "K",
         "espn": 10.8,
-        "sleeper": 7.5,
+        "sleeper": 7.6,
         "actual": null
       },
       "3126486": {
         "pos": "WR",
-        "espn": 8.6,
-        "sleeper": 6.1,
+        "espn": 8.4,
+        "sleeper": 6,
         "actual": null
       },
       "3139477": {
@@ -9539,20 +9533,20 @@
       },
       "3915511": {
         "pos": "QB",
-        "espn": 24.9,
-        "sleeper": 22.9,
+        "espn": 22.9,
+        "sleeper": 22.6,
         "actual": null
       },
       "3916148": {
         "pos": "RB",
-        "espn": 13.1,
-        "sleeper": 12.6,
+        "espn": 13.2,
+        "sleeper": 12.5,
         "actual": null
       },
       "3916433": {
         "pos": "WR",
         "espn": 12.2,
-        "sleeper": 10.7,
+        "sleeper": 10.3,
         "actual": null
       },
       "3917232": {
@@ -9599,8 +9593,8 @@
       },
       "4038441": {
         "pos": "RB",
-        "espn": 8,
-        "sleeper": 6.1,
+        "espn": 7.8,
+        "sleeper": 6.3,
         "actual": null
       },
       "4038815": {
@@ -9615,16 +9609,10 @@
         "sleeper": 5.6,
         "actual": null
       },
-      "4239993": {
-        "pos": "WR",
-        "espn": 13.4,
-        "sleeper": 13.7,
-        "actual": null
-      },
       "4239996": {
         "pos": "RB",
-        "espn": 11.1,
-        "sleeper": 11.6,
+        "espn": 10.1,
+        "sleeper": 11.8,
         "actual": null
       },
       "4241389": {
@@ -9635,7 +9623,7 @@
       },
       "4241416": {
         "pos": "RB",
-        "espn": 15.9,
+        "espn": 16.4,
         "sleeper": 14.1,
         "actual": null
       },
@@ -9648,7 +9636,7 @@
       "4242335": {
         "pos": "RB",
         "espn": 13.3,
-        "sleeper": 14.6,
+        "sleeper": 14.9,
         "actual": null
       },
       "4248528": {
@@ -9665,7 +9653,7 @@
       },
       "4258620": {
         "pos": "K",
-        "espn": 11.5,
+        "espn": 10.1,
         "sleeper": 7.5,
         "actual": null
       },
@@ -9684,31 +9672,37 @@
       "4360310": {
         "pos": "QB",
         "espn": 23.7,
-        "sleeper": 21.5,
+        "sleeper": 20.6,
         "actual": null
       },
       "4360569": {
         "pos": "RB",
         "espn": 11.2,
-        "sleeper": 10.2,
+        "sleeper": 10.1,
+        "actual": null
+      },
+      "4360689": {
+        "pos": "QB",
+        "espn": 13.9,
+        "sleeper": 16.3,
         "actual": null
       },
       "4361050": {
         "pos": "TE",
         "espn": 10,
-        "sleeper": 12,
+        "sleeper": 11.9,
         "actual": null
       },
       "4361307": {
         "pos": "TE",
         "espn": 11.2,
-        "sleeper": 12.1,
+        "sleeper": 12.2,
         "actual": null
       },
       "4361370": {
         "pos": "WR",
-        "espn": 11.7,
-        "sleeper": 12.8,
+        "espn": 11.1,
+        "sleeper": 12.6,
         "actual": null
       },
       "4361579": {
@@ -9719,20 +9713,20 @@
       },
       "4362238": {
         "pos": "RB",
-        "espn": 13.9,
+        "espn": 14.2,
         "sleeper": 12.2,
         "actual": null
       },
       "4362619": {
         "pos": "RB",
         "espn": 15.6,
-        "sleeper": 15.9,
+        "sleeper": 15.4,
         "actual": null
       },
       "4362628": {
         "pos": "WR",
-        "espn": 21.4,
-        "sleeper": 15.9,
+        "espn": 20.1,
+        "sleeper": 17,
         "actual": null
       },
       "4366031": {
@@ -9756,7 +9750,7 @@
       "4373626": {
         "pos": "RB",
         "espn": 7.4,
-        "sleeper": 8.8,
+        "sleeper": 8.9,
         "actual": null
       },
       "4373678": {
@@ -9786,7 +9780,7 @@
       "4426348": {
         "pos": "QB",
         "espn": 22.3,
-        "sleeper": 21.3,
+        "sleeper": 21.5,
         "actual": null
       },
       "4426354": {
@@ -9797,8 +9791,8 @@
       },
       "4426385": {
         "pos": "RB",
-        "espn": 10.9,
-        "sleeper": 9.2,
+        "espn": 10.8,
+        "sleeper": 9.1,
         "actual": null
       },
       "4426388": {
@@ -9822,7 +9816,7 @@
       "4427366": {
         "pos": "RB",
         "espn": 12.4,
-        "sleeper": 11.1,
+        "sleeper": 11.3,
         "actual": null
       },
       "4428331": {
@@ -9833,8 +9827,8 @@
       },
       "4428718": {
         "pos": "WR",
-        "espn": 6.6,
-        "sleeper": 6.6,
+        "espn": 7,
+        "sleeper": 7.3,
         "actual": null
       },
       "4429096": {
@@ -9870,19 +9864,19 @@
       "4430807": {
         "pos": "RB",
         "espn": 16.6,
-        "sleeper": 17.6,
+        "sleeper": 17.7,
         "actual": null
       },
       "4430834": {
         "pos": "WR",
         "espn": null,
-        "sleeper": 2.7,
+        "sleeper": 2.8,
         "actual": null
       },
       "4430878": {
         "pos": "WR",
-        "espn": 18,
-        "sleeper": 20.8,
+        "espn": 17.6,
+        "sleeper": 20.3,
         "actual": null
       },
       "4431299": {
@@ -9894,7 +9888,7 @@
       "4431459": {
         "pos": "TE",
         "espn": 5.8,
-        "sleeper": 8,
+        "sleeper": 8.1,
         "actual": null
       },
       "4431611": {
@@ -9909,12 +9903,6 @@
         "sleeper": 21.4,
         "actual": null
       },
-      "4432665": {
-        "pos": "TE",
-        "espn": 12.6,
-        "sleeper": 12.2,
-        "actual": null
-      },
       "4432708": {
         "pos": "WR",
         "espn": 7.1,
@@ -9924,19 +9912,19 @@
       "4432773": {
         "pos": "WR",
         "espn": 10.4,
-        "sleeper": 6.4,
+        "sleeper": 6.2,
         "actual": null
       },
       "4433970": {
         "pos": "QB",
         "espn": 16.8,
-        "sleeper": 17.3,
+        "sleeper": 17,
         "actual": null
       },
       "4567104": {
         "pos": "K",
         "espn": 11.6,
-        "sleeper": 9.3,
+        "sleeper": 9.2,
         "actual": null
       },
       "4567750": {
@@ -9948,7 +9936,7 @@
       "4569173": {
         "pos": "RB",
         "espn": 11.8,
-        "sleeper": 13.3,
+        "sleeper": 13.4,
         "actual": null
       },
       "4569603": {
@@ -9960,7 +9948,13 @@
       "4569618": {
         "pos": "WR",
         "espn": 11.8,
-        "sleeper": 13.1,
+        "sleeper": 13.2,
+        "actual": null
+      },
+      "4569682": {
+        "pos": "RB",
+        "espn": 4.3,
+        "sleeper": 2.1,
         "actual": null
       },
       "4569987": {
@@ -10008,13 +10002,13 @@
       "4612826": {
         "pos": "WR",
         "espn": 9.8,
-        "sleeper": 9.4,
+        "sleeper": 9.6,
         "actual": null
       },
       "4685247": {
         "pos": "RB",
         "espn": 7.8,
-        "sleeper": 8.2,
+        "sleeper": 8.3,
         "actual": null
       },
       "4685261": {
@@ -10032,25 +10026,25 @@
       "4685382": {
         "pos": "RB",
         "espn": 13.3,
-        "sleeper": 10.6,
+        "sleeper": 10.8,
         "actual": null
       },
       "4685472": {
         "pos": "WR",
         "espn": 11.3,
-        "sleeper": 11.6,
+        "sleeper": 11.7,
         "actual": null
       },
       "4685512": {
         "pos": "RB",
-        "espn": 7,
-        "sleeper": 5.6,
+        "espn": 6.9,
+        "sleeper": 5.5,
         "actual": null
       },
       "4685702": {
         "pos": "RB",
-        "espn": 15,
-        "sleeper": 12.3,
+        "espn": 15.2,
+        "sleeper": 12.9,
         "actual": null
       },
       "4685720": {
@@ -10062,7 +10056,7 @@
       "4686361": {
         "pos": "K",
         "espn": 13.1,
-        "sleeper": 9.1,
+        "sleeper": 8.9,
         "actual": null
       },
       "4686422": {
@@ -10074,7 +10068,7 @@
       "4688380": {
         "pos": "QB",
         "espn": 12.2,
-        "sleeper": 13.5,
+        "sleeper": 13.2,
         "actual": null
       },
       "4688813": {
@@ -10097,14 +10091,14 @@
       },
       "4696044": {
         "pos": "RB",
-        "espn": 6.1,
+        "espn": 6,
         "sleeper": 3.9,
         "actual": null
       },
       "4696981": {
         "pos": "RB",
         "espn": 16.4,
-        "sleeper": 15.3,
+        "sleeper": 15,
         "actual": null
       },
       "4701936": {
@@ -10122,19 +10116,13 @@
       "4711533": {
         "pos": "RB",
         "espn": 13.3,
-        "sleeper": 12.1,
+        "sleeper": 12,
         "actual": null
       },
       "4723086": {
         "pos": "TE",
         "espn": 8.4,
         "sleeper": 10,
-        "actual": null
-      },
-      "4832800": {
-        "pos": "WR",
-        "espn": null,
-        "sleeper": 8.6,
         "actual": null
       },
       "4832955": {
@@ -10151,26 +10139,32 @@
       },
       "4870653": {
         "pos": "WR",
-        "espn": 10.8,
-        "sleeper": 8.6,
+        "espn": 10.4,
+        "sleeper": 8.9,
         "actual": null
       },
       "4871023": {
         "pos": "WR",
         "espn": 9.4,
-        "sleeper": 9.4,
+        "sleeper": 9.3,
+        "actual": null
+      },
+      "4879194": {
+        "pos": "WR",
+        "espn": 10.3,
+        "sleeper": 7.9,
         "actual": null
       },
       "4880281": {
         "pos": "WR",
-        "espn": 8,
-        "sleeper": 9.3,
+        "espn": 7.6,
+        "sleeper": 9.1,
         "actual": null
       },
       "4890973": {
         "pos": "RB",
-        "espn": 13.5,
-        "sleeper": 11.3,
+        "espn": 13.9,
+        "sleeper": 11.7,
         "actual": null
       },
       "5081335": {
@@ -10182,7 +10176,7 @@
       "5081432": {
         "pos": "WR",
         "espn": 9.6,
-        "sleeper": 7.9,
+        "sleeper": 8,
         "actual": null
       },
       "5082424": {
@@ -10193,7 +10187,7 @@
       },
       "5083076": {
         "pos": "TE",
-        "espn": 9.8,
+        "espn": 9.5,
         "sleeper": 8.8,
         "actual": null
       },
@@ -10205,13 +10199,13 @@
       },
       "-16026": {
         "pos": "DST",
-        "espn": 6.3,
-        "sleeper": 7.1,
+        "espn": 6.5,
+        "sleeper": 7,
         "actual": null
       },
       "-16034": {
         "pos": "DST",
-        "espn": 7.1,
+        "espn": 7,
         "sleeper": 8.4,
         "actual": null
       },
@@ -10223,14 +10217,14 @@
       },
       "-16028": {
         "pos": "DST",
-        "espn": 8.1,
+        "espn": 8,
         "sleeper": 8.3,
         "actual": null
       },
       "-16017": {
         "pos": "DST",
         "espn": 5.9,
-        "sleeper": 8.2,
+        "sleeper": 8.3,
         "actual": null
       },
       "-16012": {
@@ -10245,16 +10239,10 @@
         "sleeper": 8.4,
         "actual": null
       },
-      "-16033": {
-        "pos": "DST",
-        "espn": 3,
-        "sleeper": 5.6,
-        "actual": null
-      },
       "-16030": {
         "pos": "DST",
-        "espn": 6.8,
-        "sleeper": 9.3,
+        "espn": 6.7,
+        "sleeper": 9.1,
         "actual": null
       },
       "-16009": {
@@ -10271,26 +10259,26 @@
       },
       "-16027": {
         "pos": "DST",
-        "espn": 6.4,
+        "espn": 6.3,
         "sleeper": 7.8,
         "actual": null
       },
       "-16014": {
         "pos": "DST",
-        "espn": 7.6,
+        "espn": 7.7,
         "sleeper": 7.5,
         "actual": null
       },
       "-16023": {
         "pos": "DST",
-        "espn": 6.3,
+        "espn": 6.2,
         "sleeper": 7.4,
         "actual": null
       },
       "-16025": {
         "pos": "DST",
         "espn": 7.5,
-        "sleeper": 6.3,
+        "sleeper": 7.2,
         "actual": null
       },
       "-16003": {

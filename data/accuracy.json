@@ -10362,7 +10362,7 @@
       "3046439": {
         "pos": "TE",
         "espn": 5.8,
-        "sleeper": 6.2,
+        "sleeper": 6.3,
         "actual": null
       },
       "3046779": {
@@ -10863,6 +10863,12 @@
         "sleeper": 9,
         "actual": null
       },
+      "4682648": {
+        "pos": "WR",
+        "espn": 8.6,
+        "sleeper": 6.5,
+        "actual": null
+      },
       "4685261": {
         "pos": "WR",
         "espn": 5.6,
@@ -11055,10 +11061,10 @@
         "sleeper": 6.7,
         "actual": null
       },
-      "-16034": {
+      "-16004": {
         "pos": "DST",
-        "espn": 5.7,
-        "sleeper": 7.8,
+        "espn": 7.1,
+        "sleeper": 8.3,
         "actual": null
       },
       "-16002": {

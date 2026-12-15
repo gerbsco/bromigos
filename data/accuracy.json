@@ -11137,903 +11137,903 @@
   },
   "14": {
     "week": 14,
-    "final": false,
+    "final": true,
     "players": {
       "14880": {
         "pos": "QB",
         "espn": 16.2,
         "sleeper": 17.5,
-        "actual": null
+        "actual": 4.54
       },
       "15818": {
         "pos": "WR",
         "espn": 6.8,
         "sleeper": 5.3,
-        "actual": null
+        "actual": 4.4
       },
       "15847": {
         "pos": "TE",
         "espn": 8.9,
         "sleeper": 11,
-        "actual": null
+        "actual": 20.5
       },
       "16737": {
         "pos": "WR",
         "espn": 12.3,
         "sleeper": 12.4,
-        "actual": null
+        "actual": 2.3
       },
       "17372": {
         "pos": "K",
         "espn": 9.3,
         "sleeper": 6.7,
-        "actual": null
+        "actual": 12.2
       },
       "2971573": {
         "pos": "K",
         "espn": 10.6,
         "sleeper": 9,
-        "actual": null
+        "actual": 15
       },
       "2976212": {
         "pos": "WR",
         "espn": 8.5,
         "sleeper": 10,
-        "actual": null
+        "actual": 6.8
       },
       "3040151": {
         "pos": "TE",
         "espn": 11.3,
         "sleeper": 11.2,
-        "actual": null
+        "actual": 9.5
       },
       "3042519": {
         "pos": "RB",
         "espn": 9.8,
         "sleeper": 9.4,
-        "actual": null
+        "actual": 8.2
       },
       "3043078": {
         "pos": "RB",
         "espn": 15.6,
         "sleeper": 13.9,
-        "actual": null
+        "actual": 8.6
       },
       "3046779": {
         "pos": "QB",
         "espn": 22.6,
         "sleeper": 21.9,
-        "actual": null
+        "actual": 25.84
       },
       "3054850": {
         "pos": "RB",
         "espn": 2.3,
         "sleeper": 3.3,
-        "actual": null
+        "actual": 1
       },
       "3068267": {
         "pos": "RB",
         "espn": 6.4,
         "sleeper": 5.2,
-        "actual": null
+        "actual": 9.3
       },
       "3116389": {
         "pos": "RB",
         "espn": 7.3,
         "sleeper": 7.3,
-        "actual": null
+        "actual": 2.6
       },
       "3117251": {
         "pos": "RB",
         "espn": 16.7,
         "sleeper": 17,
-        "actual": null
+        "actual": 12.1
       },
       "3124679": {
         "pos": "K",
         "espn": 11.4,
         "sleeper": 7.1,
-        "actual": null
+        "actual": 19.6
       },
       "3126486": {
         "pos": "WR",
         "espn": 10.5,
         "sleeper": 7.4,
-        "actual": null
+        "actual": 11.2
       },
       "3139477": {
         "pos": "QB",
         "espn": 17.7,
         "sleeper": 20.8,
-        "actual": null
+        "actual": 13.92
       },
       "3150744": {
         "pos": "K",
         "espn": 8.8,
         "sleeper": 8,
-        "actual": null
+        "actual": 2
       },
       "3915416": {
         "pos": "WR",
         "espn": 10.3,
         "sleeper": 10.7,
-        "actual": null
+        "actual": 16.5
       },
       "3915511": {
         "pos": "QB",
         "espn": 18.9,
         "sleeper": 20.1,
-        "actual": null
+        "actual": 14.68
       },
       "3916148": {
         "pos": "RB",
         "espn": 15.8,
         "sleeper": 14.4,
-        "actual": null
+        "actual": 22.3
       },
       "3916433": {
         "pos": "WR",
         "espn": 10.5,
         "sleeper": 8.1,
-        "actual": null
+        "actual": 19.3
       },
       "3917232": {
         "pos": "K",
         "espn": 10.6,
         "sleeper": 8.1,
-        "actual": null
+        "actual": 2
       },
       "3918298": {
         "pos": "QB",
         "espn": 19.5,
         "sleeper": 20.9,
-        "actual": null
+        "actual": 35.14
       },
       "3929630": {
         "pos": "RB",
         "espn": 13.2,
         "sleeper": 12.6,
-        "actual": null
+        "actual": 5.6
       },
       "4036133": {
         "pos": "TE",
         "espn": 9.2,
         "sleeper": 9.4,
-        "actual": null
+        "actual": 7.3
       },
       "4036378": {
         "pos": "QB",
         "espn": 16.1,
         "sleeper": 18.6,
-        "actual": null
+        "actual": 29.28
       },
       "4038441": {
         "pos": "RB",
         "espn": 8.8,
         "sleeper": 4.6,
-        "actual": null
+        "actual": 11.4
       },
       "4038815": {
         "pos": "RB",
         "espn": 6.2,
         "sleeper": 7,
-        "actual": null
+        "actual": 3
       },
       "4047365": {
         "pos": "RB",
         "espn": 14,
         "sleeper": 11.6,
-        "actual": null
+        "actual": 16.6
       },
       "4047650": {
         "pos": "WR",
         "espn": 8.3,
         "sleeper": 7.2,
-        "actual": null
+        "actual": 10.6
       },
       "4239993": {
         "pos": "WR",
         "espn": 10.9,
         "sleeper": 12.9,
-        "actual": null
+        "actual": 6.1
       },
       "4239996": {
         "pos": "RB",
         "espn": 11.5,
         "sleeper": 9.7,
-        "actual": null
+        "actual": 13.4
       },
       "4241416": {
         "pos": "RB",
         "espn": 21.6,
         "sleeper": 18,
-        "actual": null
+        "actual": 39.5
       },
       "4241478": {
         "pos": "WR",
         "espn": 15.3,
         "sleeper": 12.6,
-        "actual": null
+        "actual": 0
       },
       "4241985": {
         "pos": "RB",
         "espn": 3.3,
         "sleeper": 0.9,
-        "actual": null
+        "actual": 10.7
       },
       "4242335": {
         "pos": "RB",
         "espn": 16.2,
         "sleeper": 16.4,
-        "actual": null
+        "actual": 22.5
       },
       "4248528": {
         "pos": "WR",
         "espn": 12,
         "sleeper": 14.4,
-        "actual": null
+        "actual": 13.8
       },
       "4258173": {
         "pos": "WR",
         "espn": 11.9,
         "sleeper": 12.7,
-        "actual": null
+        "actual": 11.8
       },
       "4258620": {
         "pos": "K",
         "espn": 10.4,
         "sleeper": 7.1,
-        "actual": null
+        "actual": 11.2
       },
       "4262921": {
         "pos": "WR",
         "espn": 16.7,
         "sleeper": 15.1,
-        "actual": null
+        "actual": 11.8
       },
       "4360310": {
         "pos": "QB",
         "espn": 15.6,
         "sleeper": 17.8,
-        "actual": null
+        "actual": 7.2
       },
       "4360569": {
         "pos": "RB",
         "espn": 9.8,
         "sleeper": 9.2,
-        "actual": null
+        "actual": 10.5
       },
       "4360698": {
         "pos": "QB",
         "espn": 17.8,
         "sleeper": 15.7,
-        "actual": null
+        "actual": 1.96
       },
       "4361050": {
         "pos": "TE",
         "espn": 8.9,
         "sleeper": 9.3,
-        "actual": null
+        "actual": 16.1
       },
       "4361370": {
         "pos": "WR",
         "espn": 11.6,
         "sleeper": 11.4,
-        "actual": null
+        "actual": 25.1
       },
       "4361432": {
         "pos": "WR",
         "espn": 7.8,
         "sleeper": 5.2,
-        "actual": null
+        "actual": 7.4
       },
       "4361529": {
         "pos": "RB",
         "espn": 9.7,
         "sleeper": 9.9,
-        "actual": null
+        "actual": 8.2
       },
       "4361741": {
         "pos": "QB",
         "espn": 20.4,
         "sleeper": 19.5,
-        "actual": null
+        "actual": 19.48
       },
       "4362081": {
         "pos": "K",
         "espn": 10.5,
         "sleeper": 7.8,
-        "actual": null
+        "actual": 5
       },
       "4362238": {
         "pos": "RB",
         "espn": 10,
         "sleeper": 8.3,
-        "actual": null
+        "actual": 19
       },
       "4362628": {
         "pos": "WR",
         "espn": 17.2,
         "sleeper": 14.8,
-        "actual": null
+        "actual": 11.5
       },
       "4366031": {
         "pos": "WR",
         "espn": 7.2,
         "sleeper": 6.4,
-        "actual": null
+        "actual": 4.5
       },
       "4372016": {
         "pos": "WR",
         "espn": 7.9,
         "sleeper": 8.7,
-        "actual": null
+        "actual": 7.7
       },
       "4373678": {
         "pos": "WR",
         "espn": 8.4,
         "sleeper": 7.5,
-        "actual": null
+        "actual": 16.8
       },
       "4374302": {
         "pos": "WR",
         "espn": 18.8,
         "sleeper": 19.4,
-        "actual": null
+        "actual": 20.2
       },
       "4379399": {
         "pos": "RB",
         "espn": 17.4,
         "sleeper": 16.4,
-        "actual": null
+        "actual": 25.2
       },
       "4426338": {
         "pos": "QB",
         "espn": 17.1,
         "sleeper": 15.7,
-        "actual": null
+        "actual": 18.16
       },
       "4426348": {
         "pos": "QB",
         "espn": 18.1,
         "sleeper": 17.6,
-        "actual": null
+        "actual": 14.66
       },
       "4426385": {
         "pos": "RB",
         "espn": 16.9,
         "sleeper": 14.7,
-        "actual": null
+        "actual": 15.9
       },
       "4426388": {
         "pos": "WR",
         "espn": 12.7,
         "sleeper": 13.7,
-        "actual": null
+        "actual": 29.5
       },
       "4426502": {
         "pos": "WR",
         "espn": 11,
         "sleeper": 11.9,
-        "actual": null
+        "actual": 23.6
       },
       "4427095": {
         "pos": "WR",
         "espn": 6.7,
         "sleeper": 6.5,
-        "actual": null
+        "actual": 6.6
       },
       "4427366": {
         "pos": "RB",
         "espn": 11.3,
         "sleeper": 10.2,
-        "actual": null
+        "actual": 7.1
       },
       "4428331": {
         "pos": "WR",
         "espn": 8.3,
         "sleeper": 11,
-        "actual": null
+        "actual": 4
       },
       "4429059": {
         "pos": "RB",
         "espn": 9.4,
         "sleeper": 9.6,
-        "actual": null
+        "actual": 7
       },
       "4429096": {
         "pos": "RB",
         "espn": 16.2,
         "sleeper": 14.3,
-        "actual": null
+        "actual": 11.6
       },
       "4429205": {
         "pos": "WR",
         "espn": 8.1,
         "sleeper": 8.3,
-        "actual": null
+        "actual": 8
       },
       "4429615": {
         "pos": "WR",
         "espn": 11.5,
         "sleeper": 13.8,
-        "actual": null
+        "actual": 17.8
       },
       "4430027": {
         "pos": "TE",
         "espn": 10.5,
         "sleeper": 10.6,
-        "actual": null
+        "actual": 4.3
       },
       "4430737": {
         "pos": "RB",
         "espn": 10.7,
         "sleeper": 8.7,
-        "actual": null
+        "actual": 3.5
       },
       "4430807": {
         "pos": "RB",
         "espn": 16.9,
         "sleeper": 18.6,
-        "actual": null
+        "actual": 12.9
       },
       "4430878": {
         "pos": "WR",
         "espn": 17,
         "sleeper": 18.7,
-        "actual": null
+        "actual": 39.6
       },
       "4431299": {
         "pos": "WR",
         "espn": 11.3,
         "sleeper": 11.4,
-        "actual": null
+        "actual": 8.3
       },
       "4431459": {
         "pos": "TE",
         "espn": 7.1,
         "sleeper": 8.1,
-        "actual": null
+        "actual": 4.9
       },
       "4431611": {
         "pos": "QB",
         "espn": 19.2,
         "sleeper": 19.3,
-        "actual": null
+        "actual": 16.88
       },
       "4432577": {
         "pos": "QB",
         "espn": 19.2,
         "sleeper": 19.4,
-        "actual": null
+        "actual": 13.26
       },
       "4432665": {
         "pos": "TE",
         "espn": 13.3,
         "sleeper": 15.3,
-        "actual": null
+        "actual": 7
       },
       "4432708": {
         "pos": "WR",
         "espn": 8.1,
         "sleeper": 6.4,
-        "actual": null
+        "actual": 6.3
       },
       "4432773": {
         "pos": "WR",
         "espn": 5.1,
         "sleeper": 3.2,
-        "actual": null
+        "actual": 1.5
       },
       "4567048": {
         "pos": "RB",
         "espn": 20.7,
         "sleeper": 21.5,
-        "actual": null
+        "actual": 9
       },
       "4567104": {
         "pos": "K",
         "espn": 10.6,
         "sleeper": 8.7,
-        "actual": null
+        "actual": 6.7
       },
       "4567750": {
         "pos": "WR",
         "espn": 9.6,
         "sleeper": 8.9,
-        "actual": null
+        "actual": 6.4
       },
       "4568490": {
         "pos": "RB",
         "espn": 9.3,
         "sleeper": 7.7,
-        "actual": null
+        "actual": 11.6
       },
       "4569173": {
         "pos": "RB",
         "espn": 14.8,
         "sleeper": 13.7,
-        "actual": null
+        "actual": 5.5
       },
       "4569559": {
         "pos": "WR",
         "espn": 6.9,
         "sleeper": 6.4,
-        "actual": null
+        "actual": 4.6
       },
       "4569618": {
         "pos": "WR",
         "espn": 10.7,
         "sleeper": 11.5,
-        "actual": null
+        "actual": 7.1
       },
       "4569682": {
         "pos": "RB",
         "espn": 6.8,
         "sleeper": 8.2,
-        "actual": null
+        "actual": 0.8
       },
       "4569987": {
         "pos": "RB",
         "espn": 11.8,
         "sleeper": 10,
-        "actual": null
+        "actual": 7.9
       },
       "4571557": {
         "pos": "K",
         "espn": 10.7,
         "sleeper": 9.2,
-        "actual": null
+        "actual": 8.9
       },
       "4572680": {
         "pos": "TE",
         "espn": 6.2,
         "sleeper": 8.6,
-        "actual": null
+        "actual": 6.7
       },
       "4575131": {
         "pos": "RB",
         "espn": 9.7,
         "sleeper": 9.3,
-        "actual": null
+        "actual": 14.9
       },
       "4595348": {
         "pos": "WR",
         "espn": 11.3,
         "sleeper": 10.1,
-        "actual": null
+        "actual": 10.1
       },
       "4596448": {
         "pos": "RB",
         "espn": 19.2,
         "sleeper": 18,
-        "actual": null
+        "actual": 7.8
       },
       "4597500": {
         "pos": "WR",
         "espn": 8.4,
         "sleeper": 6.9,
-        "actual": null
+        "actual": 6.6
       },
       "4600981": {
         "pos": "WR",
         "espn": 8,
         "sleeper": 8.3,
-        "actual": null
+        "actual": 15.9
       },
       "4608686": {
         "pos": "RB",
         "espn": 16.5,
         "sleeper": 15.2,
-        "actual": null
+        "actual": 15.7
       },
       "4612826": {
         "pos": "WR",
         "espn": 10,
         "sleeper": 11.3,
-        "actual": null
+        "actual": 15
       },
       "4682648": {
         "pos": "WR",
         "espn": 8,
         "sleeper": 5.4,
-        "actual": null
+        "actual": 0
       },
       "4682745": {
         "pos": "RB",
         "espn": 10.8,
         "sleeper": 2.6,
-        "actual": null
+        "actual": 13.2
       },
       "4685247": {
         "pos": "RB",
         "espn": 8.6,
         "sleeper": 7.6,
-        "actual": null
+        "actual": 7.8
       },
       "4685261": {
         "pos": "WR",
         "espn": 4.7,
         "sleeper": 5.7,
-        "actual": null
+        "actual": 4.1
       },
       "4685278": {
         "pos": "WR",
         "espn": 10.7,
         "sleeper": 11.6,
-        "actual": null
+        "actual": 13.1
       },
       "4685382": {
         "pos": "RB",
         "espn": 15.5,
         "sleeper": 13.6,
-        "actual": null
+        "actual": 12.4
       },
       "4685472": {
         "pos": "WR",
         "espn": 12.8,
         "sleeper": 12.7,
-        "actual": null
+        "actual": 15.6
       },
       "4685720": {
         "pos": "QB",
         "espn": 18,
         "sleeper": 18.5,
-        "actual": null
+        "actual": 29.18
       },
       "4686361": {
         "pos": "K",
         "espn": 11,
         "sleeper": 8.7,
-        "actual": null
+        "actual": 8
       },
       "4686422": {
         "pos": "WR",
         "espn": 7.8,
         "sleeper": 6.1,
-        "actual": null
+        "actual": 13.7
       },
       "4688380": {
         "pos": "QB",
         "espn": 16.6,
         "sleeper": 16.4,
-        "actual": null
+        "actual": 21.54
       },
       "4688813": {
         "pos": "WR",
         "espn": 9,
         "sleeper": 8.3,
-        "actual": null
+        "actual": 2.7
       },
       "4689936": {
         "pos": "K",
         "espn": 11.5,
         "sleeper": 9,
-        "actual": null
+        "actual": 9.8
       },
       "4695883": {
         "pos": "WR",
         "espn": 9.7,
         "sleeper": 11,
-        "actual": null
+        "actual": 13
       },
       "4696981": {
         "pos": "RB",
         "espn": 7.7,
         "sleeper": 7.2,
-        "actual": null
+        "actual": 5.7
       },
       "4701936": {
         "pos": "WR",
         "espn": 14.4,
         "sleeper": 13.6,
-        "actual": null
+        "actual": 23.4
       },
       "4702555": {
         "pos": "RB",
         "espn": 15.8,
         "sleeper": 13.1,
-        "actual": null
+        "actual": 10.4
       },
       "4710855": {
         "pos": "WR",
         "espn": 7.6,
         "sleeper": 7.6,
-        "actual": null
+        "actual": 7.2
       },
       "4723820": {
         "pos": "WR",
         "espn": 6.4,
         "sleeper": 7.8,
-        "actual": null
+        "actual": 3.4
       },
       "4832800": {
         "pos": "WR",
         "espn": 9.7,
         "sleeper": 8.5,
-        "actual": null
+        "actual": 2.2
       },
       "4832955": {
         "pos": "RB",
         "espn": 5.6,
         "sleeper": 6.6,
-        "actual": null
+        "actual": 0.4
       },
       "4869645": {
         "pos": "WR",
         "espn": 8.6,
         "sleeper": 7.3,
-        "actual": null
+        "actual": 10.9
       },
       "4870653": {
         "pos": "WR",
         "espn": 10,
         "sleeper": 9.1,
-        "actual": null
+        "actual": 12.4
       },
       "4871023": {
         "pos": "WR",
         "espn": 12.5,
         "sleeper": 12.3,
-        "actual": null
+        "actual": 21.2
       },
       "4879194": {
         "pos": "WR",
         "espn": 8,
         "sleeper": 7.9,
-        "actual": null
+        "actual": 7.4
       },
       "4882093": {
         "pos": "RB",
         "espn": 11.4,
         "sleeper": 9.8,
-        "actual": null
+        "actual": 13.9
       },
       "4887558": {
         "pos": "RB",
         "espn": 7.5,
         "sleeper": 5.5,
-        "actual": null
+        "actual": 7.2
       },
       "4890973": {
         "pos": "RB",
         "espn": 14.7,
         "sleeper": 13.8,
-        "actual": null
+        "actual": 10.5
       },
       "4912274": {
         "pos": "RB",
         "espn": 15.7,
         "sleeper": 12.7,
-        "actual": null
+        "actual": 5.4
       },
       "5081397": {
         "pos": "RB",
         "espn": 11.9,
         "sleeper": 10.9,
-        "actual": null
+        "actual": 13.1
       },
       "5083076": {
         "pos": "TE",
         "espn": 9.1,
         "sleeper": 8.4,
-        "actual": null
+        "actual": 13.5
       },
       "-16026": {
         "pos": "DST",
         "espn": 8,
         "sleeper": 8.6,
-        "actual": null
+        "actual": 17
       },
       "-16005": {
         "pos": "DST",
         "espn": 7.1,
         "sleeper": 8.5,
-        "actual": null
+        "actual": 8
       },
       "-16021": {
         "pos": "DST",
         "espn": 5,
         "sleeper": 7.8,
-        "actual": null
+        "actual": 3
       },
       "-16007": {
         "pos": "DST",
         "espn": 5.7,
         "sleeper": 8,
-        "actual": null
+        "actual": 3
       },
       "-16030": {
         "pos": "DST",
         "espn": 6.8,
         "sleeper": 8.1,
-        "actual": null
+        "actual": 10
       },
       "-16009": {
         "pos": "DST",
         "espn": 3.9,
         "sleeper": 6.1,
-        "actual": null
+        "actual": 0
       },
       "-16024": {
         "pos": "DST",
         "espn": 5.3,
         "sleeper": 5.9,
-        "actual": null
+        "actual": 10
       },
       "-16027": {
         "pos": "DST",
         "espn": 6.1,
         "sleeper": 6.4,
-        "actual": null
+        "actual": 9
       },
       "-16014": {
         "pos": "DST",
         "espn": 3.7,
         "sleeper": 5.6,
-        "actual": null
+        "actual": 0
       },
       "-16023": {
         "pos": "DST",
         "espn": 6,
         "sleeper": 5.1,
-        "actual": null
+        "actual": 4
       },
       "-16025": {
         "pos": "DST",
         "espn": 5.8,
         "sleeper": 7.6,
-        "actual": null
+        "actual": 11
       },
       "-16003": {
         "pos": "DST",
         "espn": 8.2,
         "sleeper": 11.4,
-        "actual": null
+        "actual": -1
       },
       "-16016": {
         "pos": "DST",
         "espn": 7.5,
         "sleeper": 8.3,
-        "actual": null
+        "actual": 13
       }
     }
   },
   "summary": {
     "all": {
-      "espn": 5.55,
-      "sleeper": 5.47,
-      "n": 1761
+      "espn": 5.5,
+      "sleeper": 5.44,
+      "n": 1899
     },
     "QB": {
-      "espn": 6.67,
-      "sleeper": 6.66,
-      "n": 202
+      "espn": 6.69,
+      "sleeper": 6.7,
+      "n": 217
     },
     "TE": {
-      "espn": 4.98,
-      "sleeper": 5.15,
-      "n": 143
+      "espn": 4.97,
+      "sleeper": 5.14,
+      "n": 152
     },
     "WR": {
-      "espn": 5.61,
-      "sleeper": 5.53,
-      "n": 607
+      "espn": 5.53,
+      "sleeper": 5.46,
+      "n": 656
     },
     "K": {
-      "espn": 4.16,
-      "sleeper": 4.06,
-      "n": 145
+      "espn": 4.17,
+      "sleeper": 4.08,
+      "n": 156
     },
     "RB": {
-      "espn": 5.96,
-      "sleeper": 5.78,
-      "n": 519
+      "espn": 5.86,
+      "sleeper": 5.74,
+      "n": 563
     },
     "DST": {
-      "espn": 4.25,
-      "sleeper": 4.12,
-      "n": 145
+      "espn": 4.22,
+      "sleeper": 4.09,
+      "n": 155
     }
   }
 }

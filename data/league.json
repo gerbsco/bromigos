@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T04:57:25.780Z",
+  "fetchedAt": "2026-12-16T06:21:15.985Z",
   "leagueId": "24869044",
   "season": "2026",
   "sources": {
@@ -7646,7 +7646,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.16,
                     "percentOwned": 96.29,
-                    "percentStarted": 54.44
+                    "percentStarted": 54.5
                   },
                   "proTeamId": 14,
                   "rankings": {
@@ -9709,9 +9709,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.21,
-                    "percentOwned": 84.71,
-                    "percentStarted": 18.27
+                    "percentChange": -0.22,
+                    "percentOwned": 84.7,
+                    "percentStarted": 18.26
                   },
                   "proTeamId": 3,
                   "rankings": {
@@ -11228,7 +11228,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.1,
                     "percentOwned": 92.92,
-                    "percentStarted": 55.33
+                    "percentStarted": 55.27
                   },
                   "proTeamId": 3,
                   "rankings": {
@@ -13313,7 +13313,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.14,
                     "percentOwned": 94.1,
-                    "percentStarted": 31.92
+                    "percentStarted": 32.13
                   },
                   "proTeamId": 6,
                   "rankings": {
@@ -15388,7 +15388,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.11,
                     "percentOwned": 94.07,
-                    "percentStarted": 64.56
+                    "percentStarted": 64.61
                   },
                   "proTeamId": 23,
                   "rankings": {
@@ -17534,7 +17534,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.05,
                     "percentOwned": 84.37,
-                    "percentStarted": 37.7
+                    "percentStarted": 37.64
                   },
                   "proTeamId": 16,
                   "rankings": {
@@ -19711,7 +19711,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.21,
                     "percentOwned": 99.57,
-                    "percentStarted": 56.97
+                    "percentStarted": 57.43
                   },
                   "proTeamId": 22,
                   "rankings": {
@@ -21719,8 +21719,8 @@
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
                     "percentChange": -0.11,
-                    "percentOwned": 57.25,
-                    "percentStarted": 9.42
+                    "percentOwned": 57.24,
+                    "percentStarted": 9.41
                   },
                   "proTeamId": 23,
                   "rankings": {
@@ -23625,7 +23625,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.09,
                     "percentOwned": 92.87,
-                    "percentStarted": 79.5
+                    "percentStarted": 79.57
                   },
                   "proTeamId": 26,
                   "rankings": {
@@ -25969,7 +25969,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.05,
                     "percentOwned": 64.65,
-                    "percentStarted": 21.51
+                    "percentStarted": 21.45
                   },
                   "proTeamId": 16,
                   "rankings": {
@@ -27717,8 +27717,8 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.32,
-                    "percentOwned": 61.74,
+                    "percentChange": -0.33,
+                    "percentOwned": 61.73,
                     "percentStarted": 13.49
                   },
                   "proTeamId": 17,
@@ -29449,7 +29449,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.12,
                     "percentOwned": 29.87,
-                    "percentStarted": 7.09
+                    "percentStarted": 7.07
                   },
                   "proTeamId": 26,
                   "rankings": {
@@ -31481,9 +31481,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -5.46,
-                    "percentOwned": 50.89,
-                    "percentStarted": 19.75
+                    "percentChange": -5.59,
+                    "percentOwned": 50.75,
+                    "percentStarted": 19.4
                   },
                   "proTeamId": 8,
                   "rankings": {
@@ -33270,7 +33270,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.07,
                     "percentOwned": 66.53,
-                    "percentStarted": 56.16
+                    "percentStarted": 56.19
                   },
                   "proTeamId": 11,
                   "rankings": {
@@ -37579,8 +37579,8 @@
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
                     "percentChange": -0.11,
-                    "percentOwned": 80.94,
-                    "percentStarted": 26.64
+                    "percentOwned": 80.93,
+                    "percentStarted": 26.62
                   },
                   "proTeamId": 7,
                   "rankings": {
@@ -39641,7 +39641,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.08,
                     "percentOwned": 77.63,
-                    "percentStarted": 14.62
+                    "percentStarted": 14.65
                   },
                   "proTeamId": 22,
                   "rankings": {
@@ -41371,7 +41371,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": 0,
                     "percentOwned": 87.53,
-                    "percentStarted": 47.44
+                    "percentStarted": 47.62
                   },
                   "proTeamId": 9,
                   "rankings": {
@@ -49272,9 +49272,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.12,
-                    "percentOwned": 50.44,
-                    "percentStarted": 13.28
+                    "percentChange": -0.13,
+                    "percentOwned": 50.43,
+                    "percentStarted": 13.23
                   },
                   "proTeamId": 25,
                   "rankings": {
@@ -51249,7 +51249,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.17,
                     "percentOwned": 93.21,
-                    "percentStarted": 48.21
+                    "percentStarted": 48.13
                   },
                   "proTeamId": 12,
                   "rankings": {
@@ -53152,8 +53152,8 @@
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
                     "percentChange": -0.23,
-                    "percentOwned": 96.91,
-                    "percentStarted": 47.98
+                    "percentOwned": 96.9,
+                    "percentStarted": 48.27
                   },
                   "proTeamId": 3,
                   "rankings": {
@@ -55165,7 +55165,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.17,
                     "percentOwned": 98.93,
-                    "percentStarted": 87.65
+                    "percentStarted": 87.68
                   },
                   "proTeamId": 1,
                   "rankings": {
@@ -57148,9 +57148,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.17,
-                    "percentOwned": 66.33,
-                    "percentStarted": 56.93
+                    "percentChange": -0.18,
+                    "percentOwned": 66.32,
+                    "percentStarted": 56.89
                   },
                   "proTeamId": 5,
                   "rankings": {
@@ -59514,9 +59514,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.52,
-                    "percentOwned": 16.92,
-                    "percentStarted": 3.78
+                    "percentChange": -0.54,
+                    "percentOwned": 16.9,
+                    "percentStarted": 3.75
                   },
                   "proTeamId": 18,
                   "rankings": {
@@ -62449,7 +62449,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.04,
                     "percentOwned": 11.31,
-                    "percentStarted": 9.64
+                    "percentStarted": 9.63
                   },
                   "proTeamId": 5,
                   "rankings": {
@@ -64404,7 +64404,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": 0.02,
                     "percentOwned": 24.98,
-                    "percentStarted": 6.53
+                    "percentStarted": 6.52
                   },
                   "proTeamId": 34,
                   "rankings": {
@@ -67783,7 +67783,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.12,
                     "percentOwned": 99.79,
-                    "percentStarted": 96.95
+                    "percentStarted": 96.94
                   },
                   "proTeamId": 2,
                   "rankings": {
@@ -69884,7 +69884,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.25,
                     "percentOwned": 99.64,
-                    "percentStarted": 93.1
+                    "percentStarted": 93.11
                   },
                   "proTeamId": 12,
                   "rankings": {
@@ -71829,7 +71829,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.23,
                     "percentOwned": 98.7,
-                    "percentStarted": 84.54
+                    "percentStarted": 84.47
                   },
                   "proTeamId": 34,
                   "rankings": {
@@ -73752,7 +73752,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.2,
                     "percentOwned": 98.15,
-                    "percentStarted": 75.5
+                    "percentStarted": 75.49
                   },
                   "proTeamId": 33,
                   "rankings": {
@@ -75877,7 +75877,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.15,
                     "percentOwned": 93.46,
-                    "percentStarted": 38.64
+                    "percentStarted": 38.96
                   },
                   "proTeamId": 30,
                   "rankings": {
@@ -78050,7 +78050,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.1,
                     "percentOwned": 93.33,
-                    "percentStarted": 67.78
+                    "percentStarted": 67.7
                   },
                   "proTeamId": 8,
                   "rankings": {
@@ -80108,7 +80108,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.18,
                     "percentOwned": 97.33,
-                    "percentStarted": 79.88
+                    "percentStarted": 79.9
                   },
                   "proTeamId": 9,
                   "rankings": {
@@ -82037,9 +82037,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.18,
+                    "percentChange": -0.19,
                     "percentOwned": 92.51,
-                    "percentStarted": 59.9
+                    "percentStarted": 59.86
                   },
                   "proTeamId": 3,
                   "rankings": {
@@ -85965,7 +85965,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.09,
                     "percentOwned": 89.74,
-                    "percentStarted": 81.46
+                    "percentStarted": 81.48
                   },
                   "proTeamId": 34,
                   "rankings": {
@@ -87972,7 +87972,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.03,
                     "percentOwned": 66.27,
-                    "percentStarted": 31.74
+                    "percentStarted": 31.78
                   },
                   "proTeamId": 7,
                   "rankings": {
@@ -90159,8 +90159,8 @@
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
                     "percentChange": -0.2,
-                    "percentOwned": 58.22,
-                    "percentStarted": 9.55
+                    "percentOwned": 58.21,
+                    "percentStarted": 9.56
                   },
                   "proTeamId": 21,
                   "rankings": {
@@ -91782,8 +91782,8 @@
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
                     "percentChange": -0.01,
-                    "percentOwned": 65.54,
-                    "percentStarted": 9.32
+                    "percentOwned": 65.53,
+                    "percentStarted": 9.39
                   },
                   "proTeamId": 22,
                   "rankings": {
@@ -93901,9 +93901,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.17,
-                    "percentOwned": 69.63,
-                    "percentStarted": 31.34
+                    "percentChange": -0.18,
+                    "percentOwned": 69.62,
+                    "percentStarted": 31.3
                   },
                   "proTeamId": 16,
                   "rankings": {
@@ -96058,9 +96058,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.48,
-                    "percentOwned": 40.35,
-                    "percentStarted": 9.01
+                    "percentChange": -0.5,
+                    "percentOwned": 40.33,
+                    "percentStarted": 8.98
                   },
                   "proTeamId": 19,
                   "rankings": {
@@ -97768,9 +97768,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.51,
-                    "percentOwned": 43.86,
-                    "percentStarted": 33.35
+                    "percentChange": -0.52,
+                    "percentOwned": 43.85,
+                    "percentStarted": 33.32
                   },
                   "proTeamId": 21,
                   "rankings": {
@@ -100145,8 +100145,8 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.36,
-                    "percentOwned": 63.7,
+                    "percentChange": -0.37,
+                    "percentOwned": 63.69,
                     "percentStarted": 14.54
                   },
                   "proTeamId": 14,
@@ -101483,7 +101483,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.26,
                     "percentOwned": 98.73,
-                    "percentStarted": 75.6
+                    "percentStarted": 75.54
                   },
                   "proTeamId": 33,
                   "rankings": {
@@ -103694,7 +103694,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.1,
                     "percentOwned": 99.81,
-                    "percentStarted": 91.08
+                    "percentStarted": 91.11
                   },
                   "proTeamId": 2,
                   "rankings": {
@@ -105881,7 +105881,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.12,
                     "percentOwned": 90.85,
-                    "percentStarted": 34.19
+                    "percentStarted": 34.29
                   },
                   "proTeamId": 5,
                   "rankings": {
@@ -107955,7 +107955,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.21,
                     "percentOwned": 98.27,
-                    "percentStarted": 73.62
+                    "percentStarted": 73.71
                   },
                   "proTeamId": 4,
                   "rankings": {
@@ -109885,9 +109885,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.83,
-                    "percentOwned": 56.67,
-                    "percentStarted": 9.59
+                    "percentChange": -0.86,
+                    "percentOwned": 56.65,
+                    "percentStarted": 9.58
                   },
                   "proTeamId": 34,
                   "rankings": {
@@ -111343,7 +111343,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.13,
                     "percentOwned": 91.38,
-                    "percentStarted": 53.96
+                    "percentStarted": 53.99
                   },
                   "proTeamId": 11,
                   "rankings": {
@@ -113346,9 +113346,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.18,
+                    "percentChange": -0.19,
                     "percentOwned": 93.35,
-                    "percentStarted": 46.54
+                    "percentStarted": 46.51
                   },
                   "proTeamId": 30,
                   "rankings": {
@@ -115584,7 +115584,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": 0.04,
                     "percentOwned": 73.6,
-                    "percentStarted": 35.81
+                    "percentStarted": 35.91
                   },
                   "proTeamId": 28,
                   "rankings": {
@@ -117304,7 +117304,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.19,
                     "percentOwned": 88.52,
-                    "percentStarted": 72.78
+                    "percentStarted": 72.8
                   },
                   "proTeamId": 7,
                   "rankings": {
@@ -119632,7 +119632,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.03,
                     "percentOwned": 81.63,
-                    "percentStarted": 31.53
+                    "percentStarted": 31.48
                   },
                   "proTeamId": 30,
                   "rankings": {
@@ -121777,7 +121777,7 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.08,
+                    "percentChange": -0.09,
                     "percentOwned": 26.78,
                     "percentStarted": 3.51
                   },
@@ -123331,9 +123331,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.2,
-                    "percentOwned": 43.15,
-                    "percentStarted": 5.46
+                    "percentChange": -0.21,
+                    "percentOwned": 43.14,
+                    "percentStarted": 5.45
                   },
                   "proTeamId": 34,
                   "rankings": {
@@ -124513,7 +124513,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.24,
                     "percentOwned": 90.38,
-                    "percentStarted": 84.27
+                    "percentStarted": 84.24
                   },
                   "proTeamId": 2,
                   "rankings": {
@@ -126358,9 +126358,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.42,
-                    "percentOwned": 28.51,
-                    "percentStarted": 5.4
+                    "percentChange": -0.44,
+                    "percentOwned": 28.49,
+                    "percentStarted": 5.36
                   },
                   "proTeamId": 30,
                   "rankings": {
@@ -127739,7 +127739,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.04,
                     "percentOwned": 38.56,
-                    "percentStarted": 8.44
+                    "percentStarted": 8.43
                   },
                   "proTeamId": 20,
                   "rankings": {
@@ -129610,9 +129610,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.71,
-                    "percentOwned": 27.47,
-                    "percentStarted": 10.8
+                    "percentChange": -0.73,
+                    "percentOwned": 27.45,
+                    "percentStarted": 10.71
                   },
                   "proTeamId": 15,
                   "rankings": {
@@ -131591,9 +131591,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.05,
+                    "percentChange": -0.06,
                     "percentOwned": 42.8,
-                    "percentStarted": 13.87
+                    "percentStarted": 13.81
                   },
                   "proTeamId": 33,
                   "rankings": {
@@ -133764,7 +133764,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.24,
                     "percentOwned": 99.63,
-                    "percentStarted": 52.4
+                    "percentStarted": 52.82
                   },
                   "proTeamId": 6,
                   "rankings": {
@@ -135757,7 +135757,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.21,
                     "percentOwned": 93.09,
-                    "percentStarted": 66.59
+                    "percentStarted": 66.42
                   },
                   "proTeamId": 24,
                   "rankings": {
@@ -137986,7 +137986,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.09,
                     "percentOwned": 87.88,
-                    "percentStarted": 51.05
+                    "percentStarted": 50.98
                   },
                   "proTeamId": 18,
                   "rankings": {
@@ -139715,7 +139715,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.22,
                     "percentOwned": 91.78,
-                    "percentStarted": 63.92
+                    "percentStarted": 63.8
                   },
                   "proTeamId": 17,
                   "rankings": {
@@ -141862,7 +141862,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.14,
                     "percentOwned": 92.23,
-                    "percentStarted": 72.54
+                    "percentStarted": 72.56
                   },
                   "proTeamId": 10,
                   "rankings": {
@@ -143716,7 +143716,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.25,
                     "percentOwned": 96.15,
-                    "percentStarted": 77.78
+                    "percentStarted": 77.71
                   },
                   "proTeamId": 8,
                   "rankings": {
@@ -145635,7 +145635,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": 0.02,
                     "percentOwned": 75.02,
-                    "percentStarted": 40.72
+                    "percentStarted": 40.74
                   },
                   "proTeamId": 29,
                   "rankings": {
@@ -147936,8 +147936,8 @@
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
                     "percentChange": -0.18,
-                    "percentOwned": 68.75,
-                    "percentStarted": 16.79
+                    "percentOwned": 68.74,
+                    "percentStarted": 16.73
                   },
                   "proTeamId": 5,
                   "rankings": {
@@ -149822,9 +149822,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.23,
+                    "percentChange": -0.24,
                     "percentOwned": 93.14,
-                    "percentStarted": 59.35
+                    "percentStarted": 59.28
                   },
                   "proTeamId": 25,
                   "rankings": {
@@ -151595,9 +151595,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.09,
+                    "percentChange": -0.1,
                     "percentOwned": 84.19,
-                    "percentStarted": 17.68
+                    "percentStarted": 17.74
                   },
                   "proTeamId": 15,
                   "rankings": {
@@ -153673,9 +153673,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.22,
-                    "percentOwned": 90.09,
-                    "percentStarted": 57.16
+                    "percentChange": -0.23,
+                    "percentOwned": 90.08,
+                    "percentStarted": 57.01
                   },
                   "proTeamId": 34,
                   "rankings": {
@@ -155957,9 +155957,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.16,
-                    "percentOwned": 71.38,
-                    "percentStarted": 54.68
+                    "percentChange": -0.17,
+                    "percentOwned": 71.37,
+                    "percentStarted": 54.65
                   },
                   "proTeamId": 30,
                   "rankings": {
@@ -158380,7 +158380,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.15,
                     "percentOwned": 98.76,
-                    "percentStarted": 86.65
+                    "percentStarted": 86.67
                   },
                   "proTeamId": 18,
                   "rankings": {
@@ -160462,9 +160462,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": 0.12,
+                    "percentChange": 0.13,
                     "percentOwned": 42.8,
-                    "percentStarted": 38.99
+                    "percentStarted": 39.01
                   },
                   "proTeamId": 20,
                   "rankings": {
@@ -162301,9 +162301,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.85,
-                    "percentOwned": 25.4,
-                    "percentStarted": 4.13
+                    "percentChange": -0.87,
+                    "percentOwned": 25.38,
+                    "percentStarted": 4.09
                   },
                   "proTeamId": 8,
                   "rankings": {
@@ -165382,7 +165382,7 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.21,
+                    "percentChange": -0.22,
                     "percentOwned": 68.51,
                     "percentStarted": 10.22
                   },
@@ -166490,7 +166490,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.16,
                     "percentOwned": 95.3,
-                    "percentStarted": 27.81
+                    "percentStarted": 28.05
                   },
                   "proTeamId": 30,
                   "rankings": {
@@ -168335,7 +168335,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.1,
                     "percentOwned": 91.84,
-                    "percentStarted": 63.38
+                    "percentStarted": 63.47
                   },
                   "proTeamId": 9,
                   "rankings": {
@@ -169704,9 +169704,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -4.94,
-                    "percentOwned": 80.5,
-                    "percentStarted": 37.8
+                    "percentChange": -5.07,
+                    "percentOwned": 80.37,
+                    "percentStarted": 37.61
                   },
                   "proTeamId": 9,
                   "rankings": {
@@ -171377,7 +171377,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.02,
                     "percentOwned": 60.15,
-                    "percentStarted": 48.73
+                    "percentStarted": 48.74
                   },
                   "proTeamId": 23,
                   "rankings": {
@@ -173283,7 +173283,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.11,
                     "percentOwned": 97.43,
-                    "percentStarted": 79.14
+                    "percentStarted": 79.15
                   },
                   "proTeamId": 19,
                   "rankings": {
@@ -175299,9 +175299,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.17,
+                    "percentChange": -0.18,
                     "percentOwned": 94.05,
-                    "percentStarted": 62.51
+                    "percentStarted": 62.3
                   },
                   "proTeamId": 8,
                   "rankings": {
@@ -177412,9 +177412,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": 0.02,
+                    "percentChange": 0.01,
                     "percentOwned": 34.67,
-                    "percentStarted": 18.88
+                    "percentStarted": 18.95
                   },
                   "proTeamId": 9,
                   "rankings": {
@@ -179667,8 +179667,8 @@
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
                     "percentChange": -0.05,
-                    "percentOwned": 40.76,
-                    "percentStarted": 13.63
+                    "percentOwned": 40.75,
+                    "percentStarted": 13.6
                   },
                   "proTeamId": 15,
                   "rankings": {
@@ -181412,9 +181412,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.45,
-                    "percentOwned": 80.86,
-                    "percentStarted": 73.07
+                    "percentChange": -0.46,
+                    "percentOwned": 80.85,
+                    "percentStarted": 73
                   },
                   "proTeamId": 8,
                   "rankings": {
@@ -183467,7 +183467,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.18,
                     "percentOwned": 92.25,
-                    "percentStarted": 67.12
+                    "percentStarted": 67.08
                   },
                   "proTeamId": 16,
                   "rankings": {
@@ -185453,7 +185453,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": 0.02,
                     "percentOwned": 70.87,
-                    "percentStarted": 29.1
+                    "percentStarted": 29.09
                   },
                   "proTeamId": 2,
                   "rankings": {
@@ -187493,9 +187493,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.12,
+                    "percentChange": -0.13,
                     "percentOwned": 28.19,
-                    "percentStarted": 7
+                    "percentStarted": 6.99
                   },
                   "proTeamId": 4,
                   "rankings": {
@@ -193993,7 +193993,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.2,
                     "percentOwned": 98.55,
-                    "percentStarted": 43.07
+                    "percentStarted": 43.41
                   },
                   "proTeamId": 6,
                   "rankings": {
@@ -196063,7 +196063,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.33,
                     "percentOwned": 99.61,
-                    "percentStarted": 66.59
+                    "percentStarted": 66.94
                   },
                   "proTeamId": 8,
                   "rankings": {
@@ -198051,8 +198051,8 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -1.38,
-                    "percentOwned": 65.18,
+                    "percentChange": -1.44,
+                    "percentOwned": 65.12,
                     "percentStarted": 9.28
                   },
                   "proTeamId": 17,
@@ -198819,7 +198819,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.21,
                     "percentOwned": 97.89,
-                    "percentStarted": 86.51
+                    "percentStarted": 86.49
                   },
                   "proTeamId": 29,
                   "rankings": {
@@ -200862,7 +200862,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.1,
                     "percentOwned": 88.25,
-                    "percentStarted": 41.85
+                    "percentStarted": 41.78
                   },
                   "proTeamId": 28,
                   "rankings": {
@@ -202822,7 +202822,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.19,
                     "percentOwned": 98.66,
-                    "percentStarted": 80.46
+                    "percentStarted": 80.49
                   },
                   "proTeamId": 25,
                   "rankings": {
@@ -204955,7 +204955,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": 0,
                     "percentOwned": 82.86,
-                    "percentStarted": 34.07
+                    "percentStarted": 34.16
                   },
                   "proTeamId": 25,
                   "rankings": {
@@ -206798,7 +206798,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": 0,
                     "percentOwned": 77.22,
-                    "percentStarted": 40.01
+                    "percentStarted": 40
                   },
                   "proTeamId": 5,
                   "rankings": {
@@ -208819,7 +208819,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.13,
                     "percentOwned": 91.25,
-                    "percentStarted": 78.95
+                    "percentStarted": 78.97
                   },
                   "proTeamId": 26,
                   "rankings": {
@@ -210361,9 +210361,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.41,
-                    "percentOwned": 78.01,
-                    "percentStarted": 9.34
+                    "percentChange": -0.42,
+                    "percentOwned": 78,
+                    "percentStarted": 9.31
                   },
                   "proTeamId": 12,
                   "rankings": {
@@ -212324,7 +212324,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.07,
                     "percentOwned": 65.17,
-                    "percentStarted": 13.24
+                    "percentStarted": 13.22
                   },
                   "proTeamId": 16,
                   "rankings": {
@@ -214136,7 +214136,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": 0.03,
                     "percentOwned": 59.21,
-                    "percentStarted": 47.43
+                    "percentStarted": 47.48
                   },
                   "proTeamId": 27,
                   "rankings": {
@@ -216532,7 +216532,7 @@
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
                     "percentChange": -0.16,
-                    "percentOwned": 16.05,
+                    "percentOwned": 16.04,
                     "percentStarted": 0.13
                   },
                   "proTeamId": 0,
@@ -216894,7 +216894,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": 0.11,
                     "percentOwned": 42.78,
-                    "percentStarted": 19.52
+                    "percentStarted": 19.6
                   },
                   "proTeamId": 7,
                   "rankings": {
@@ -220100,9 +220100,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.34,
-                    "percentOwned": 52.3,
-                    "percentStarted": 23.27
+                    "percentChange": -0.35,
+                    "percentOwned": 52.29,
+                    "percentStarted": 23.1
                   },
                   "proTeamId": 5,
                   "rankings": {
@@ -224257,7 +224257,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.1,
                     "percentOwned": 96.56,
-                    "percentStarted": 72.76
+                    "percentStarted": 72.9
                   },
                   "proTeamId": 4,
                   "rankings": {
@@ -226499,7 +226499,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.24,
                     "percentOwned": 99.6,
-                    "percentStarted": 81.89
+                    "percentStarted": 81.93
                   },
                   "proTeamId": 13,
                   "rankings": {
@@ -228446,8 +228446,8 @@
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
                     "percentChange": -0.14,
-                    "percentOwned": 96.09,
-                    "percentStarted": 60.68
+                    "percentOwned": 96.08,
+                    "percentStarted": 60.69
                   },
                   "proTeamId": 20,
                   "rankings": {
@@ -230486,7 +230486,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.15,
                     "percentOwned": 91.14,
-                    "percentStarted": 31.24
+                    "percentStarted": 31.25
                   },
                   "proTeamId": 19,
                   "rankings": {
@@ -232651,7 +232651,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.28,
                     "percentOwned": 98.98,
-                    "percentStarted": 92.98
+                    "percentStarted": 92.76
                   },
                   "proTeamId": 27,
                   "rankings": {
@@ -234841,7 +234841,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.23,
                     "percentOwned": 99.28,
-                    "percentStarted": 84.76
+                    "percentStarted": 84.82
                   },
                   "proTeamId": 4,
                   "rankings": {
@@ -237110,7 +237110,7 @@
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
                     "percentChange": -0.03,
-                    "percentOwned": 83.99,
+                    "percentOwned": 83.98,
                     "percentStarted": 30.01
                   },
                   "proTeamId": 23,
@@ -243129,8 +243129,8 @@
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
                     "percentChange": -0.13,
-                    "percentOwned": 79.03,
-                    "percentStarted": 27.16
+                    "percentOwned": 79.02,
+                    "percentStarted": 27.06
                   },
                   "proTeamId": 12,
                   "rankings": {
@@ -245200,9 +245200,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.18,
+                    "percentChange": -0.19,
                     "percentOwned": 64.27,
-                    "percentStarted": 28.94
+                    "percentStarted": 28.97
                   },
                   "proTeamId": 14,
                   "rankings": {
@@ -247494,7 +247494,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.13,
                     "percentOwned": 85.21,
-                    "percentStarted": 64.92
+                    "percentStarted": 64.98
                   },
                   "proTeamId": 23,
                   "rankings": {
@@ -249865,7 +249865,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.09,
                     "percentOwned": 95.49,
-                    "percentStarted": 76.07
+                    "percentStarted": 76.06
                   },
                   "proTeamId": 12,
                   "rankings": {
@@ -251828,9 +251828,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.12,
+                    "percentChange": -0.13,
                     "percentOwned": 31.89,
-                    "percentStarted": 23.59
+                    "percentStarted": 23.58
                   },
                   "proTeamId": 27,
                   "rankings": {
@@ -253791,7 +253791,7 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.01,
+                    "percentChange": -0.02,
                     "percentOwned": 15.03,
                     "percentStarted": 4.03
                   },
@@ -257547,7 +257547,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.23,
                     "percentOwned": 98.42,
-                    "percentStarted": 81.49
+                    "percentStarted": 81.47
                   },
                   "proTeamId": 13,
                   "rankings": {
@@ -259897,7 +259897,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.11,
                     "percentOwned": 93.64,
-                    "percentStarted": 54.47
+                    "percentStarted": 54.48
                   },
                   "proTeamId": 20,
                   "rankings": {
@@ -261779,7 +261779,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.11,
                     "percentOwned": 91.06,
-                    "percentStarted": 48.98
+                    "percentStarted": 48.91
                   },
                   "proTeamId": 27,
                   "rankings": {
@@ -263778,7 +263778,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.06,
                     "percentOwned": 87.19,
-                    "percentStarted": 53.62
+                    "percentStarted": 53.61
                   },
                   "proTeamId": 24,
                   "rankings": {
@@ -265791,7 +265791,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.15,
                     "percentOwned": 92.84,
-                    "percentStarted": 55.28
+                    "percentStarted": 55.34
                   },
                   "proTeamId": 28,
                   "rankings": {
@@ -267798,7 +267798,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.11,
                     "percentOwned": 94.59,
-                    "percentStarted": 80.32
+                    "percentStarted": 80.34
                   },
                   "proTeamId": 10,
                   "rankings": {
@@ -270042,7 +270042,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.21,
                     "percentOwned": 99.13,
-                    "percentStarted": 92.83
+                    "percentStarted": 92.82
                   },
                   "proTeamId": 25,
                   "rankings": {
@@ -272052,7 +272052,7 @@
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
                     "percentChange": -0.01,
-                    "percentOwned": 98.89,
+                    "percentOwned": 98.88,
                     "percentStarted": 91.43
                   },
                   "proTeamId": 29,
@@ -274263,9 +274263,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.16,
-                    "percentOwned": 94.35,
-                    "percentStarted": 56.3
+                    "percentChange": -0.17,
+                    "percentOwned": 94.34,
+                    "percentStarted": 56.28
                   },
                   "proTeamId": 12,
                   "rankings": {
@@ -276458,7 +276458,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.1,
                     "percentOwned": 97.49,
-                    "percentStarted": 82.98
+                    "percentStarted": 83
                   },
                   "proTeamId": 9,
                   "rankings": {
@@ -278405,9 +278405,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.21,
-                    "percentOwned": 39.76,
-                    "percentStarted": 5.3
+                    "percentChange": -0.22,
+                    "percentOwned": 39.75,
+                    "percentStarted": 5.29
                   },
                   "proTeamId": 18,
                   "rankings": {
@@ -280388,7 +280388,7 @@
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
                     "percentChange": -0.15,
-                    "percentOwned": 88.43,
+                    "percentOwned": 88.42,
                     "percentStarted": 81.92
                   },
                   "proTeamId": 16,
@@ -282465,7 +282465,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": 0.07,
                     "percentOwned": 68.73,
-                    "percentStarted": 53.39
+                    "percentStarted": 53.49
                   },
                   "proTeamId": 25,
                   "rankings": {
@@ -284852,9 +284852,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -1.73,
-                    "percentOwned": 81.47,
-                    "percentStarted": 62.17
+                    "percentChange": -1.77,
+                    "percentOwned": 81.43,
+                    "percentStarted": 61.95
                   },
                   "proTeamId": 3,
                   "rankings": {
@@ -287154,7 +287154,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.08,
                     "percentOwned": 38.11,
-                    "percentStarted": 5.65
+                    "percentStarted": 5.64
                   },
                   "proTeamId": 17,
                   "rankings": {
@@ -289054,7 +289054,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.17,
                     "percentOwned": 99.39,
-                    "percentStarted": 88.96
+                    "percentStarted": 88.99
                   },
                   "proTeamId": 11,
                   "rankings": {
@@ -291269,8 +291269,8 @@
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
                     "percentChange": -0.29,
-                    "percentOwned": 95.89,
-                    "percentStarted": 63.91
+                    "percentOwned": 95.88,
+                    "percentStarted": 63.67
                   },
                   "proTeamId": 21,
                   "rankings": {
@@ -293280,7 +293280,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.19,
                     "percentOwned": 98.23,
-                    "percentStarted": 40.47
+                    "percentStarted": 40.78
                   },
                   "proTeamId": 6,
                   "rankings": {
@@ -295140,8 +295140,8 @@
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
                     "percentChange": -0.5,
-                    "percentOwned": 97.63,
-                    "percentStarted": 76.39
+                    "percentOwned": 97.62,
+                    "percentStarted": 76.23
                   },
                   "proTeamId": 21,
                   "rankings": {
@@ -296684,7 +296684,7 @@
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
                     "percentChange": -0.2,
-                    "percentOwned": 88.99,
+                    "percentOwned": 88.98,
                     "percentStarted": 8.22
                   },
                   "proTeamId": 14,
@@ -297741,7 +297741,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.17,
                     "percentOwned": 91.32,
-                    "percentStarted": 62.19
+                    "percentStarted": 62.14
                   },
                   "proTeamId": 3,
                   "rankings": {
@@ -299708,7 +299708,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.1,
                     "percentOwned": 53.79,
-                    "percentStarted": 10.33
+                    "percentStarted": 10.31
                   },
                   "proTeamId": 34,
                   "rankings": {
@@ -301425,7 +301425,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.17,
                     "percentOwned": 91.29,
-                    "percentStarted": 74.58
+                    "percentStarted": 74.62
                   },
                   "proTeamId": 14,
                   "rankings": {
@@ -303484,9 +303484,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.25,
+                    "percentChange": -0.26,
                     "percentOwned": 82.13,
-                    "percentStarted": 35.88
+                    "percentStarted": 35.69
                   },
                   "proTeamId": 3,
                   "rankings": {
@@ -308717,7 +308717,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.09,
                     "percentOwned": 91.53,
-                    "percentStarted": 73.9
+                    "percentStarted": 73.79
                   },
                   "proTeamId": 16,
                   "rankings": {
@@ -311104,7 +311104,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": 0.03,
                     "percentOwned": 59.03,
-                    "percentStarted": 14.3
+                    "percentStarted": 14.33
                   },
                   "proTeamId": 20,
                   "rankings": {
@@ -313285,8 +313285,8 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.25,
-                    "percentOwned": 24.74,
+                    "percentChange": -0.26,
+                    "percentOwned": 24.73,
                     "percentStarted": 1.96
                   },
                   "proTeamId": 20,
@@ -314639,7 +314639,7 @@
                     "averageDraftPosition": 170,
                     "percentChange": -0.05,
                     "percentOwned": 20.98,
-                    "percentStarted": 1.44
+                    "percentStarted": 1.45
                   },
                   "proTeamId": 6,
                   "rankings": {
@@ -318659,9 +318659,9 @@
                   "ownership": {
                     "auctionValueAverage": 0,
                     "averageDraftPosition": 170,
-                    "percentChange": -0.16,
+                    "percentChange": -0.17,
                     "percentOwned": 65.86,
-                    "percentStarted": 19.09
+                    "percentStarted": 19.02
                   },
                   "proTeamId": 34,
                   "rankings": {
@@ -772627,11 +772627,11 @@
           "auctionValueAverageChange": -1.28,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 11.34,
-          "date": 1797395419886,
+          "date": 1797399020166,
           "leagueType": 0,
           "percentChange": -0.22,
           "percentOwned": 84.25,
-          "percentStarted": 41.31
+          "percentStarted": 41.44
         },
         "proTeamId": 6,
         "rankings": {
@@ -774486,11 +774486,11 @@
           "auctionValueAverageChange": -0.29,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -5.14,
-          "date": 1797395420731,
+          "date": 1797399021020,
           "leagueType": 0,
           "percentChange": -0.12,
-          "percentOwned": 77.75,
-          "percentStarted": 34.87
+          "percentOwned": 77.74,
+          "percentStarted": 34.84
         },
         "proTeamId": 2,
         "rankings": {
@@ -776194,11 +776194,11 @@
           "auctionValueAverageChange": -1.02,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 10.53,
-          "date": 1797395418824,
+          "date": 1797399019087,
           "leagueType": 0,
-          "percentChange": -0.23,
+          "percentChange": -0.24,
           "percentOwned": 74.78,
-          "percentStarted": 52.17
+          "percentStarted": 52.14
         },
         "proTeamId": 34,
         "rankings": {
@@ -778282,11 +778282,11 @@
           "auctionValueAverageChange": -2.48,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -7.52,
-          "date": 1797395420399,
+          "date": 1797399020683,
           "leagueType": 0,
-          "percentChange": -0.11,
-          "percentOwned": 73.24,
-          "percentStarted": 36.14
+          "percentChange": -0.12,
+          "percentOwned": 73.23,
+          "percentStarted": 36.15
         },
         "proTeamId": 1,
         "rankings": {
@@ -780140,11 +780140,11 @@
           "auctionValueAverageChange": -2.64,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -10.98,
-          "date": 1797395419209,
+          "date": 1797399019518,
           "leagueType": 0,
-          "percentChange": -0.12,
+          "percentChange": -0.13,
           "percentOwned": 72.63,
-          "percentStarted": 16.75
+          "percentStarted": 16.78
         },
         "proTeamId": 14,
         "rankings": {
@@ -781984,11 +781984,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 1.31,
-          "date": 1797395421380,
+          "date": 1797399021612,
           "leagueType": 0,
-          "percentChange": -0.61,
-          "percentOwned": 62.38,
-          "percentStarted": 38.73
+          "percentChange": -0.63,
+          "percentOwned": 62.36,
+          "percentStarted": 38.63
         },
         "proTeamId": 26,
         "rankings": {
@@ -783827,11 +783827,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.02,
-          "date": 1797395420440,
+          "date": 1797399020736,
           "leagueType": 0,
-          "percentChange": -0.26,
-          "percentOwned": 62.29,
-          "percentStarted": 35.13
+          "percentChange": -0.27,
+          "percentOwned": 62.28,
+          "percentStarted": 35.12
         },
         "proTeamId": 28,
         "rankings": {
@@ -785474,11 +785474,11 @@
           "auctionValueAverageChange": -1.03,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 9.97,
-          "date": 1797395420553,
+          "date": 1797399020857,
           "leagueType": 0,
-          "percentChange": -0.25,
+          "percentChange": -0.26,
           "percentOwned": 60.21,
-          "percentStarted": 51.2
+          "percentStarted": 51.16
         },
         "proTeamId": 24,
         "rankings": {
@@ -787407,11 +787407,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.35,
-          "date": 1797395418956,
+          "date": 1797399019256,
           "leagueType": 0,
-          "percentChange": -0.27,
-          "percentOwned": 59.04,
-          "percentStarted": 39.57
+          "percentChange": -0.28,
+          "percentOwned": 59.03,
+          "percentStarted": 39.55
         },
         "proTeamId": 2,
         "rankings": {
@@ -789383,11 +789383,11 @@
           "auctionValueAverageChange": -0.15,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 1.68,
-          "date": 1797395418914,
+          "date": 1797399019215,
           "leagueType": 0,
           "percentChange": 0.05,
           "percentOwned": 57.35,
-          "percentStarted": 40.11
+          "percentStarted": 40.18
         },
         "proTeamId": 12,
         "rankings": {
@@ -791453,11 +791453,11 @@
           "auctionValueAverageChange": -0.99,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 13.81,
-          "date": 1797395419300,
+          "date": 1797399019615,
           "leagueType": 0,
           "percentChange": -0.15,
           "percentOwned": 54.27,
-          "percentStarted": 39.25
+          "percentStarted": 39.24
         },
         "proTeamId": 26,
         "rankings": {
@@ -793289,7 +793289,7 @@
           "auctionValueAverageChange": -1.75,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -6.6,
-          "date": 1797395419626,
+          "date": 1797399019933,
           "leagueType": 0,
           "percentChange": -0.07,
           "percentOwned": 53.08,
@@ -795082,11 +795082,11 @@
           "auctionValueAverageChange": -0.31,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -6.61,
-          "date": 1797395421512,
+          "date": 1797399021746,
           "leagueType": 0,
-          "percentChange": -0.1,
+          "percentChange": -0.11,
           "percentOwned": 49.72,
-          "percentStarted": 6.95
+          "percentStarted": 6.94
         },
         "proTeamId": 12,
         "rankings": {
@@ -796837,11 +796837,11 @@
           "auctionValueAverageChange": -0.17,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.18,
-          "date": 1797395421983,
+          "date": 1797399022196,
           "leagueType": 0,
-          "percentChange": -0.12,
+          "percentChange": -0.13,
           "percentOwned": 48.78,
-          "percentStarted": 5.99
+          "percentStarted": 5.98
         },
         "proTeamId": 18,
         "rankings": {
@@ -797894,11 +797894,11 @@
           "auctionValueAverageChange": -0.18,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -2.14,
-          "date": 1797395419432,
+          "date": 1797399019746,
           "leagueType": 0,
-          "percentChange": -0.08,
-          "percentOwned": 47.78,
-          "percentStarted": 16.5
+          "percentChange": -0.09,
+          "percentOwned": 47.77,
+          "percentStarted": 16.49
         },
         "proTeamId": 17,
         "rankings": {
@@ -799640,11 +799640,11 @@
           "auctionValueAverageChange": -0.02,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.32,
-          "date": 1797395421864,
+          "date": 1797399022075,
           "leagueType": 0,
-          "percentChange": -0.71,
-          "percentOwned": 46.9,
-          "percentStarted": 20.31
+          "percentChange": -0.73,
+          "percentOwned": 46.88,
+          "percentStarted": 20.2
         },
         "proTeamId": 13,
         "rankings": {
@@ -801369,10 +801369,10 @@
           "auctionValueAverageChange": -0.32,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -6.51,
-          "date": 1797395419516,
+          "date": 1797399019812,
           "leagueType": 0,
-          "percentChange": -0.13,
-          "percentOwned": 46.19,
+          "percentChange": -0.14,
+          "percentOwned": 46.18,
           "percentStarted": 9.36
         },
         "proTeamId": 33,
@@ -803181,11 +803181,11 @@
           "auctionValueAverageChange": -0.04,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 1.02,
-          "date": 1797395421023,
+          "date": 1797399021280,
           "leagueType": 0,
-          "percentChange": -0.45,
-          "percentOwned": 45.74,
-          "percentStarted": 14.04
+          "percentChange": -0.47,
+          "percentOwned": 45.72,
+          "percentStarted": 14.01
         },
         "proTeamId": 30,
         "rankings": {
@@ -804951,7 +804951,7 @@
           "auctionValueAverageChange": -0.27,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -1,
-          "date": 1797395418930,
+          "date": 1797399019231,
           "leagueType": 0,
           "percentChange": -0.05,
           "percentOwned": 44.67,
@@ -807013,11 +807013,11 @@
           "auctionValueAverageChange": -0.29,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -6.68,
-          "date": 1797395421914,
+          "date": 1797399022131,
           "leagueType": 0,
-          "percentChange": -0.13,
-          "percentOwned": 43.46,
-          "percentStarted": 6.32
+          "percentChange": -0.14,
+          "percentOwned": 43.45,
+          "percentStarted": 6.3
         },
         "proTeamId": 21,
         "rankings": {
@@ -808706,11 +808706,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.2,
-          "date": 1797395420450,
+          "date": 1797399020748,
           "leagueType": 0,
-          "percentChange": -1.64,
-          "percentOwned": 43.1,
-          "percentStarted": 18.26
+          "percentChange": -1.68,
+          "percentOwned": 43.06,
+          "percentStarted": 18.16
         },
         "proTeamId": 21,
         "rankings": {
@@ -809691,11 +809691,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.11,
-          "date": 1797395422039,
+          "date": 1797399022244,
           "leagueType": 0,
           "percentChange": -0.13,
           "percentOwned": 42.83,
-          "percentStarted": 34.44
+          "percentStarted": 34.43
         },
         "proTeamId": 28,
         "rankings": {
@@ -811433,11 +811433,11 @@
           "auctionValueAverageChange": -0.25,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -3.35,
-          "date": 1797395420582,
+          "date": 1797399020884,
           "leagueType": 0,
-          "percentChange": -1.63,
-          "percentOwned": 41.24,
-          "percentStarted": 5.94
+          "percentChange": -1.68,
+          "percentOwned": 41.18,
+          "percentStarted": 5.91
         },
         "proTeamId": 30,
         "rankings": {
@@ -813040,9 +813040,9 @@
           "auctionValueAverageChange": -0.39,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -12.26,
-          "date": 1797395421775,
+          "date": 1797399021989,
           "leagueType": 0,
-          "percentChange": -0.1,
+          "percentChange": -0.11,
           "percentOwned": 40.55,
           "percentStarted": 5.04
         },
@@ -815021,10 +815021,10 @@
           "auctionValueAverageChange": -1.06,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -5.68,
-          "date": 1797395420631,
+          "date": 1797399020925,
           "leagueType": 0,
           "percentChange": -0.17,
-          "percentOwned": 40.51,
+          "percentOwned": 40.5,
           "percentStarted": 3.42
         },
         "proTeamId": 27,
@@ -816614,10 +816614,10 @@
           "auctionValueAverageChange": -3.78,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -4.24,
-          "date": 1797395421623,
+          "date": 1797399021832,
           "leagueType": 0,
-          "percentChange": -0.33,
-          "percentOwned": 39.87,
+          "percentChange": -0.34,
+          "percentOwned": 39.86,
           "percentStarted": 5.34
         },
         "proTeamId": 26,
@@ -817786,11 +817786,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.64,
-          "date": 1797395422061,
+          "date": 1797399022261,
           "leagueType": 0,
           "percentChange": -0.12,
           "percentOwned": 39.53,
-          "percentStarted": 30.69
+          "percentStarted": 30.68
         },
         "proTeamId": 19,
         "rankings": {
@@ -819588,10 +819588,10 @@
           "auctionValueAverageChange": -2.99,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -5.42,
-          "date": 1797395421167,
+          "date": 1797399021411,
           "leagueType": 0,
           "percentChange": -0.11,
-          "percentOwned": 39.11,
+          "percentOwned": 39.1,
           "percentStarted": 4.12
         },
         "proTeamId": 17,
@@ -820733,11 +820733,11 @@
           "auctionValueAverageChange": -0.08,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.09,
-          "date": 1797395419702,
+          "date": 1797399020007,
           "leagueType": 0,
-          "percentChange": 0,
+          "percentChange": -0.01,
           "percentOwned": 38.69,
-          "percentStarted": 13.08
+          "percentStarted": 13.1
         },
         "proTeamId": 26,
         "rankings": {
@@ -822418,7 +822418,7 @@
           "auctionValueAverageChange": -0.47,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 3.48,
-          "date": 1797395418831,
+          "date": 1797399019093,
           "leagueType": 0,
           "percentChange": -0.08,
           "percentOwned": 38.32,
@@ -824446,11 +824446,11 @@
           "auctionValueAverageChange": -0.14,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 1.15,
-          "date": 1797395420913,
+          "date": 1797399021165,
           "leagueType": 0,
           "percentChange": -0.02,
           "percentOwned": 38,
-          "percentStarted": 5.75
+          "percentStarted": 5.74
         },
         "proTeamId": 13,
         "rankings": {
@@ -826421,11 +826421,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.02,
-          "date": 1797395420498,
+          "date": 1797399020789,
           "leagueType": 0,
           "percentChange": -0.03,
           "percentOwned": 38,
-          "percentStarted": 12.7
+          "percentStarted": 12.71
         },
         "proTeamId": 23,
         "rankings": {
@@ -828201,11 +828201,11 @@
           "auctionValueAverageChange": -0.04,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.43,
-          "date": 1797395421299,
+          "date": 1797399021527,
           "leagueType": 0,
-          "percentChange": -0.09,
-          "percentOwned": 37.95,
-          "percentStarted": 8.76
+          "percentChange": -0.1,
+          "percentOwned": 37.94,
+          "percentStarted": 8.73
         },
         "proTeamId": 18,
         "rankings": {
@@ -830060,11 +830060,11 @@
           "auctionValueAverageChange": -0.14,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.48,
-          "date": 1797395419297,
+          "date": 1797399019612,
           "leagueType": 0,
           "percentChange": -0.1,
           "percentOwned": 35.65,
-          "percentStarted": 29.98
+          "percentStarted": 29.96
         },
         "proTeamId": 3,
         "rankings": {
@@ -831894,11 +831894,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.59,
-          "date": 1797395419503,
+          "date": 1797399019801,
           "leagueType": 0,
-          "percentChange": -0.13,
-          "percentOwned": 34.2,
-          "percentStarted": 14.71
+          "percentChange": -0.14,
+          "percentOwned": 34.19,
+          "percentStarted": 14.7
         },
         "proTeamId": 4,
         "rankings": {
@@ -833738,9 +833738,9 @@
           "auctionValueAverageChange": -0.69,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -11.24,
-          "date": 1797395420382,
+          "date": 1797399020671,
           "leagueType": 0,
-          "percentChange": -0.13,
+          "percentChange": -0.14,
           "percentOwned": 32.96,
           "percentStarted": 0.5
         },
@@ -834267,9 +834267,9 @@
           "auctionValueAverageChange": -0.65,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -3.31,
-          "date": 1797395420446,
+          "date": 1797399020742,
           "leagueType": 0,
-          "percentChange": -0.17,
+          "percentChange": -0.18,
           "percentOwned": 32.85,
           "percentStarted": 3.62
         },
@@ -835962,9 +835962,9 @@
           "auctionValueAverageChange": -0.37,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.98,
-          "date": 1797395419486,
+          "date": 1797399019780,
           "leagueType": 0,
-          "percentChange": -0.15,
+          "percentChange": -0.16,
           "percentOwned": 32.09,
           "percentStarted": 20.66
         },
@@ -837446,11 +837446,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.35,
-          "date": 1797395418949,
+          "date": 1797399019248,
           "leagueType": 0,
           "percentChange": -0.03,
           "percentOwned": 31.38,
-          "percentStarted": 17.84
+          "percentStarted": 17.85
         },
         "proTeamId": 4,
         "rankings": {
@@ -839531,11 +839531,11 @@
           "auctionValueAverageChange": -2.52,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -5.49,
-          "date": 1797395420006,
+          "date": 1797399020323,
           "leagueType": 0,
           "percentChange": -0.03,
           "percentOwned": 31.11,
-          "percentStarted": 10.26
+          "percentStarted": 10.25
         },
         "proTeamId": 24,
         "rankings": {
@@ -841448,7 +841448,7 @@
           "auctionValueAverageChange": -0.69,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -11.4,
-          "date": 1797395420457,
+          "date": 1797399020752,
           "leagueType": 0,
           "percentChange": -0.12,
           "percentOwned": 30.57,
@@ -842793,11 +842793,11 @@
           "auctionValueAverageChange": -0.05,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 1.12,
-          "date": 1797395421752,
+          "date": 1797399021971,
           "leagueType": 0,
           "percentChange": 0.01,
           "percentOwned": 30.3,
-          "percentStarted": 2.95
+          "percentStarted": 2.96
         },
         "proTeamId": 25,
         "rankings": {
@@ -844637,7 +844637,7 @@
           "auctionValueAverageChange": -0.44,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 5.79,
-          "date": 1797395419909,
+          "date": 1797399020181,
           "leagueType": 0,
           "percentChange": -0.07,
           "percentOwned": 30.3,
@@ -846370,9 +846370,9 @@
           "auctionValueAverageChange": -2.15,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -6.72,
-          "date": 1797395419961,
+          "date": 1797399020230,
           "leagueType": 0,
-          "percentChange": -0.14,
+          "percentChange": -0.15,
           "percentOwned": 30.13,
           "percentStarted": 1.99
         },
@@ -847439,10 +847439,10 @@
           "auctionValueAverageChange": -0.81,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -7.26,
-          "date": 1797395421305,
+          "date": 1797399021532,
           "leagueType": 0,
           "percentChange": -0.12,
-          "percentOwned": 29.87,
+          "percentOwned": 29.86,
           "percentStarted": 1.49
         },
         "proTeamId": 10,
@@ -848806,11 +848806,11 @@
           "auctionValueAverageChange": -0.43,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -3.6,
-          "date": 1797395419463,
+          "date": 1797399019769,
           "leagueType": 0,
           "percentChange": 0.04,
           "percentOwned": 28.66,
-          "percentStarted": 11.44
+          "percentStarted": 11.46
         },
         "proTeamId": 27,
         "rankings": {
@@ -850541,10 +850541,10 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.1,
-          "date": 1797395419552,
+          "date": 1797399019852,
           "leagueType": 0,
-          "percentChange": -0.09,
-          "percentOwned": 28.12,
+          "percentChange": -0.1,
+          "percentOwned": 28.11,
           "percentStarted": 9.83
         },
         "proTeamId": 34,
@@ -852386,11 +852386,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.41,
-          "date": 1797395420291,
+          "date": 1797399020580,
           "leagueType": 0,
           "percentChange": 0.06,
           "percentOwned": 27.93,
-          "percentStarted": 17.7
+          "percentStarted": 17.66
         },
         "proTeamId": 27,
         "rankings": {
@@ -854161,7 +854161,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.11,
-          "date": 1797395421188,
+          "date": 1797399021430,
           "leagueType": 0,
           "percentChange": -0.05,
           "percentOwned": 27.3,
@@ -855992,11 +855992,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.32,
-          "date": 1797395421173,
+          "date": 1797399021417,
           "leagueType": 0,
           "percentChange": -0.07,
           "percentOwned": 27.3,
-          "percentStarted": 14.85
+          "percentStarted": 14.83
         },
         "proTeamId": 5,
         "rankings": {
@@ -859646,9 +859646,9 @@
           "auctionValueAverageChange": -6.49,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -1.76,
-          "date": 1797395419561,
+          "date": 1797399019861,
           "leagueType": 0,
-          "percentChange": -0.11,
+          "percentChange": -0.12,
           "percentOwned": 26.69,
           "percentStarted": 6.04
         },
@@ -860554,7 +860554,7 @@
           "auctionValueAverageChange": -0.34,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -6.2,
-          "date": 1797395420252,
+          "date": 1797399020546,
           "leagueType": 0,
           "percentChange": -0.05,
           "percentOwned": 26.24,
@@ -861979,11 +861979,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.03,
-          "date": 1797395418838,
+          "date": 1797399019153,
           "leagueType": 0,
-          "percentChange": -0.53,
-          "percentOwned": 25.18,
-          "percentStarted": 20.04
+          "percentChange": -0.54,
+          "percentOwned": 25.17,
+          "percentStarted": 20.01
         },
         "proTeamId": 29,
         "rankings": {
@@ -864666,10 +864666,10 @@
           "auctionValueAverageChange": -0.83,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -5.92,
-          "date": 1797395421482,
+          "date": 1797399021710,
           "leagueType": 0,
           "percentChange": -0.09,
-          "percentOwned": 24.51,
+          "percentOwned": 24.5,
           "percentStarted": 1.32
         },
         "proTeamId": 29,
@@ -866733,11 +866733,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.02,
-          "date": 1797395420047,
+          "date": 1797399020349,
           "leagueType": 0,
-          "percentChange": -0.49,
-          "percentOwned": 23.5,
-          "percentStarted": 3.66
+          "percentChange": -0.5,
+          "percentOwned": 23.48,
+          "percentStarted": 3.65
         },
         "proTeamId": 19,
         "rankings": {
@@ -867915,11 +867915,11 @@
           "auctionValueAverageChange": -0.01,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.55,
-          "date": 1797395420387,
+          "date": 1797399020677,
           "leagueType": 0,
           "percentChange": -0.01,
           "percentOwned": 23.35,
-          "percentStarted": 19.02
+          "percentStarted": 19.03
         },
         "proTeamId": 4,
         "rankings": {
@@ -869822,10 +869822,10 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 1.1,
-          "date": 1797395422044,
+          "date": 1797399022253,
           "leagueType": 0,
-          "percentChange": -0.14,
-          "percentOwned": 23.31,
+          "percentChange": -0.15,
+          "percentOwned": 23.3,
           "percentStarted": 0.89
         },
         "proTeamId": 28,
@@ -871103,7 +871103,7 @@
           "auctionValueAverageChange": -0.14,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -2.8,
-          "date": 1797395419855,
+          "date": 1797399020143,
           "leagueType": 0,
           "percentChange": -0.01,
           "percentOwned": 23.21,
@@ -872914,11 +872914,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.29,
-          "date": 1797395419322,
+          "date": 1797399019625,
           "leagueType": 0,
-          "percentChange": -0.2,
-          "percentOwned": 22.39,
-          "percentStarted": 6.99
+          "percentChange": -0.21,
+          "percentOwned": 22.38,
+          "percentStarted": 6.98
         },
         "proTeamId": 29,
         "rankings": {
@@ -876573,11 +876573,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.08,
-          "date": 1797395420965,
+          "date": 1797399021216,
           "leagueType": 0,
           "percentChange": -0.18,
           "percentOwned": 21.55,
-          "percentStarted": 3.73
+          "percentStarted": 3.72
         },
         "proTeamId": 13,
         "rankings": {
@@ -878368,10 +878368,10 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.19,
-          "date": 1797395420330,
+          "date": 1797399020607,
           "leagueType": 0,
           "percentChange": -0.05,
-          "percentOwned": 21.21,
+          "percentOwned": 21.2,
           "percentStarted": 12.57
         },
         "proTeamId": 13,
@@ -880241,11 +880241,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.09,
-          "date": 1797395418909,
+          "date": 1797399019212,
           "leagueType": 0,
-          "percentChange": -0.87,
-          "percentOwned": 21.06,
-          "percentStarted": 17.04
+          "percentChange": -0.89,
+          "percentOwned": 21.03,
+          "percentStarted": 16.99
         },
         "proTeamId": 13,
         "rankings": {
@@ -882154,11 +882154,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.02,
-          "date": 1797395418844,
+          "date": 1797399019156,
           "leagueType": 0,
           "percentChange": 0,
           "percentOwned": 20.61,
-          "percentStarted": 12.45
+          "percentStarted": 12.46
         },
         "proTeamId": 28,
         "rankings": {
@@ -884133,9 +884133,9 @@
           "auctionValueAverageChange": -0.66,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -13.46,
-          "date": 1797395420946,
+          "date": 1797399021198,
           "leagueType": 0,
-          "percentChange": -0.06,
+          "percentChange": -0.07,
           "percentOwned": 20.53,
           "percentStarted": 2.13
         },
@@ -885432,7 +885432,7 @@
           "auctionValueAverageChange": -0.32,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -6.31,
-          "date": 1797395420952,
+          "date": 1797399021201,
           "leagueType": 0,
           "percentChange": 0.01,
           "percentOwned": 19.78,
@@ -887251,7 +887251,7 @@
           "auctionValueAverageChange": -0.77,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -5.53,
-          "date": 1797395419790,
+          "date": 1797399020087,
           "leagueType": 0,
           "percentChange": -0.09,
           "percentOwned": 19.69,
@@ -888380,7 +888380,7 @@
           "auctionValueAverageChange": -4.16,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -7.2,
-          "date": 1797395421716,
+          "date": 1797399021935,
           "leagueType": 0,
           "percentChange": -0.07,
           "percentOwned": 18.87,
@@ -889984,7 +889984,7 @@
           "auctionValueAverageChange": -0.32,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -4.67,
-          "date": 1797395421804,
+          "date": 1797399022016,
           "leagueType": 0,
           "percentChange": -0.06,
           "percentOwned": 16.66,
@@ -890345,7 +890345,7 @@
           "auctionValueAverageChange": -0.16,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.27,
-          "date": 1797395419892,
+          "date": 1797399020170,
           "leagueType": 0,
           "percentChange": -0.02,
           "percentOwned": 15.65,
@@ -892665,11 +892665,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 1.05,
-          "date": 1797395419384,
+          "date": 1797399019689,
           "leagueType": 0,
           "percentChange": -0.09,
           "percentOwned": 14.89,
-          "percentStarted": 2.84
+          "percentStarted": 2.83
         },
         "proTeamId": 17,
         "rankings": {
@@ -897431,7 +897431,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.06,
-          "date": 1797395418883,
+          "date": 1797399019192,
           "leagueType": 0,
           "percentChange": -0.04,
           "percentOwned": 14.37,
@@ -899432,9 +899432,9 @@
           "auctionValueAverageChange": -0.27,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -5.22,
-          "date": 1797395420900,
+          "date": 1797399021157,
           "leagueType": 0,
-          "percentChange": -0.03,
+          "percentChange": -0.04,
           "percentOwned": 13.99,
           "percentStarted": 0.69
         },
@@ -900756,7 +900756,7 @@
           "auctionValueAverageChange": -0.05,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.07,
-          "date": 1797395419247,
+          "date": 1797399019556,
           "leagueType": 0,
           "percentChange": 0,
           "percentOwned": 13.85,
@@ -902811,11 +902811,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 2.39,
-          "date": 1797395419372,
+          "date": 1797399019677,
           "leagueType": 0,
           "percentChange": -0.05,
           "percentOwned": 13.57,
-          "percentStarted": 2.57
+          "percentStarted": 2.56
         },
         "proTeamId": 26,
         "rankings": {
@@ -904387,7 +904387,7 @@
           "auctionValueAverageChange": -0.16,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.93,
-          "date": 1797395421682,
+          "date": 1797399021900,
           "leagueType": 0,
           "percentChange": -0.06,
           "percentOwned": 13.32,
@@ -906205,7 +906205,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.53,
-          "date": 1797395419381,
+          "date": 1797399019684,
           "leagueType": 0,
           "percentChange": 0,
           "percentOwned": 13.09,
@@ -907933,11 +907933,11 @@
           "auctionValueAverageChange": -0.14,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.96,
-          "date": 1797395421406,
+          "date": 1797399021641,
           "leagueType": 0,
-          "percentChange": -0.27,
-          "percentOwned": 12.92,
-          "percentStarted": 4.3
+          "percentChange": -0.28,
+          "percentOwned": 12.91,
+          "percentStarted": 4.28
         },
         "proTeamId": 24,
         "rankings": {
@@ -909790,11 +909790,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 1.77,
-          "date": 1797395418879,
+          "date": 1797399019189,
           "leagueType": 0,
           "percentChange": 0.08,
           "percentOwned": 12.87,
-          "percentStarted": 6.01
+          "percentStarted": 6.03
         },
         "proTeamId": 20,
         "rankings": {
@@ -913509,10 +913509,10 @@
           "auctionValueAverageChange": -0.2,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -1.13,
-          "date": 1797395420205,
+          "date": 1797399020498,
           "leagueType": 0,
-          "percentChange": -0.03,
-          "percentOwned": 12.31,
+          "percentChange": -0.04,
+          "percentOwned": 12.3,
           "percentStarted": 0.66
         },
         "proTeamId": 1,
@@ -914607,7 +914607,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.36,
-          "date": 1797395421308,
+          "date": 1797399021536,
           "leagueType": 0,
           "percentChange": -0.1,
           "percentOwned": 12.06,
@@ -916156,11 +916156,11 @@
           "auctionValueAverageChange": -0.15,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.13,
-          "date": 1797395420193,
+          "date": 1797399020484,
           "leagueType": 0,
           "percentChange": -0.08,
           "percentOwned": 12.04,
-          "percentStarted": 1.54
+          "percentStarted": 1.53
         },
         "proTeamId": 5,
         "rankings": {
@@ -917684,11 +917684,11 @@
           "auctionValueAverageChange": -0.01,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.02,
-          "date": 1797395420962,
+          "date": 1797399021212,
           "leagueType": 0,
           "percentChange": 0.2,
-          "percentOwned": 11.88,
-          "percentStarted": 8.42
+          "percentOwned": 11.89,
+          "percentStarted": 8.45
         },
         "proTeamId": 11,
         "rankings": {
@@ -918403,11 +918403,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.01,
-          "date": 1797395421993,
+          "date": 1797399022207,
           "leagueType": 0,
-          "percentChange": -0.08,
-          "percentOwned": 11.37,
-          "percentStarted": 2.72
+          "percentChange": -0.09,
+          "percentOwned": 11.36,
+          "percentStarted": 2.7
         },
         "proTeamId": 10,
         "rankings": {
@@ -920084,10 +920084,10 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.31,
-          "date": 1797395421473,
+          "date": 1797399021701,
           "leagueType": 0,
           "percentChange": -0.03,
-          "percentOwned": 10.57,
+          "percentOwned": 10.56,
           "percentStarted": 1.07
         },
         "proTeamId": 2,
@@ -921509,11 +921509,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.13,
-          "date": 1797395419317,
+          "date": 1797399019622,
           "leagueType": 0,
-          "percentChange": -0.46,
-          "percentOwned": 9.38,
-          "percentStarted": 2.21
+          "percentChange": -0.47,
+          "percentOwned": 9.37,
+          "percentStarted": 2.19
         },
         "proTeamId": 30,
         "rankings": {
@@ -922820,7 +922820,7 @@
           "auctionValueAverageChange": -0.01,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.29,
-          "date": 1797395419576,
+          "date": 1797399019881,
           "leagueType": 0,
           "percentChange": -0.09,
           "percentOwned": 9.31,
@@ -924118,7 +924118,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0,
-          "date": 1797395421092,
+          "date": 1797399021350,
           "leagueType": 0,
           "percentChange": -0.08,
           "percentOwned": 9.14,
@@ -925348,11 +925348,11 @@
           "auctionValueAverageChange": -0.01,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.2,
-          "date": 1797395419233,
+          "date": 1797399019545,
           "leagueType": 0,
           "percentChange": -0.05,
           "percentOwned": 9.14,
-          "percentStarted": 7.65
+          "percentStarted": 7.64
         },
         "proTeamId": 12,
         "rankings": {
@@ -925871,7 +925871,7 @@
           "auctionValueAverageChange": -0.05,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 1.27,
-          "date": 1797395419335,
+          "date": 1797399019645,
           "leagueType": 0,
           "percentChange": -0.01,
           "percentOwned": 9.04,
@@ -927720,7 +927720,7 @@
           "auctionValueAverageChange": -0.03,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.08,
-          "date": 1797395419203,
+          "date": 1797399019512,
           "leagueType": 0,
           "percentChange": -0.06,
           "percentOwned": 8.49,
@@ -929059,7 +929059,7 @@
           "auctionValueAverageChange": -0.04,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.49,
-          "date": 1797388221376,
+          "date": 1797399021170,
           "leagueType": 0,
           "percentChange": -0.03,
           "percentOwned": 7.89,
@@ -931545,11 +931545,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.07,
-          "date": 1797395421875,
+          "date": 1797399022082,
           "leagueType": 0,
           "percentChange": -0.06,
           "percentOwned": 7.75,
-          "percentStarted": 5.51
+          "percentStarted": 5.5
         },
         "proTeamId": 9,
         "rankings": {
@@ -935055,7 +935055,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 1.78,
-          "date": 1797395418941,
+          "date": 1797399019238,
           "leagueType": 0,
           "percentChange": -0.02,
           "percentOwned": 6.98,
@@ -937019,11 +937019,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.06,
-          "date": 1797395421817,
+          "date": 1797399022026,
           "leagueType": 0,
           "percentChange": -0.07,
           "percentOwned": 6.76,
-          "percentStarted": 1.96
+          "percentStarted": 1.95
         },
         "proTeamId": 21,
         "rankings": {
@@ -938338,7 +938338,7 @@
           "auctionValueAverageChange": -0.35,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -3.64,
-          "date": 1797395419801,
+          "date": 1797399020091,
           "leagueType": 0,
           "percentChange": -0.03,
           "percentOwned": 6.75,
@@ -939814,9 +939814,9 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.01,
-          "date": 1797395421241,
+          "date": 1797399021487,
           "leagueType": 0,
-          "percentChange": -0.06,
+          "percentChange": -0.07,
           "percentOwned": 6.7,
           "percentStarted": 1.2
         },
@@ -941185,11 +941185,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 1.5,
-          "date": 1797395421852,
+          "date": 1797399022052,
           "leagueType": 0,
-          "percentChange": -0.27,
-          "percentOwned": 6.65,
-          "percentStarted": 3.01
+          "percentChange": -0.28,
+          "percentOwned": 6.64,
+          "percentStarted": 3
         },
         "proTeamId": 17,
         "rankings": {
@@ -942558,11 +942558,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.79,
-          "date": 1797395420267,
+          "date": 1797399020554,
           "leagueType": 0,
           "percentChange": -0.06,
           "percentOwned": 6.55,
-          "percentStarted": 3.5
+          "percentStarted": 3.49
         },
         "proTeamId": 14,
         "rankings": {
@@ -944067,7 +944067,7 @@
           "auctionValueAverageChange": -0.27,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -4.18,
-          "date": 1797395421052,
+          "date": 1797399021305,
           "leagueType": 0,
           "percentChange": -0.04,
           "percentOwned": 6.54,
@@ -944929,11 +944929,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.41,
-          "date": 1797395420619,
+          "date": 1797399020911,
           "leagueType": 0,
           "percentChange": -0.06,
           "percentOwned": 6.36,
-          "percentStarted": 2.8
+          "percentStarted": 2.79
         },
         "proTeamId": 15,
         "rankings": {
@@ -946651,9 +946651,9 @@
           "auctionValueAverageChange": -0.17,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.19,
-          "date": 1797395421337,
+          "date": 1797399021567,
           "leagueType": 0,
-          "percentChange": -0.04,
+          "percentChange": -0.05,
           "percentOwned": 6.26,
           "percentStarted": 0.3
         },
@@ -947234,11 +947234,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.08,
-          "date": 1797395421786,
+          "date": 1797399022000,
           "leagueType": 0,
           "percentChange": 0.02,
           "percentOwned": 6.23,
-          "percentStarted": 0.66
+          "percentStarted": 0.67
         },
         "proTeamId": 22,
         "rankings": {
@@ -947908,11 +947908,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.29,
-          "date": 1797391820914,
+          "date": 1797399021323,
           "leagueType": 0,
           "percentChange": -0.03,
           "percentOwned": 5.77,
-          "percentStarted": 0.52
+          "percentStarted": 0.53
         },
         "proTeamId": 24,
         "rankings": {
@@ -949522,9 +949522,9 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.12,
-          "date": 1797395419444,
+          "date": 1797399019760,
           "leagueType": 0,
-          "percentChange": -0.07,
+          "percentChange": -0.08,
           "percentOwned": 5.74,
           "percentStarted": 3.72
         },
@@ -951147,7 +951147,7 @@
           "auctionValueAverageChange": -0.12,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 1,
-          "date": 1797391820508,
+          "date": 1797399020761,
           "leagueType": 0,
           "percentChange": -0.01,
           "percentOwned": 5.65,
@@ -952824,7 +952824,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.1,
-          "date": 1797395420420,
+          "date": 1797399020714,
           "leagueType": 0,
           "percentChange": -0.06,
           "percentOwned": 5.55,
@@ -954295,10 +954295,10 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.81,
-          "date": 1797395418919,
+          "date": 1797399019220,
           "leagueType": 0,
           "percentChange": -0.01,
-          "percentOwned": 5.18,
+          "percentOwned": 5.17,
           "percentStarted": 2.51
         },
         "proTeamId": 11,
@@ -956223,10 +956223,10 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.07,
-          "date": 1797395421674,
+          "date": 1797399021888,
           "leagueType": 0,
-          "percentChange": -0.06,
-          "percentOwned": 5.07,
+          "percentChange": -0.07,
+          "percentOwned": 5.06,
           "percentStarted": 0.14
         },
         "proTeamId": 11,
@@ -957678,7 +957678,7 @@
           "auctionValueAverageChange": -0.17,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.38,
-          "date": 1797395420256,
+          "date": 1797399020549,
           "leagueType": 0,
           "percentChange": -0.03,
           "percentOwned": 5.06,
@@ -959146,7 +959146,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.03,
-          "date": 1797395421269,
+          "date": 1797399021507,
           "leagueType": 0,
           "percentChange": 0,
           "percentOwned": 5.01,
@@ -960925,10 +960925,10 @@
           "auctionValueAverageChange": -0.13,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 1,
-          "date": 1797395420935,
+          "date": 1797399021180,
           "leagueType": 0,
-          "percentChange": -0.4,
-          "percentOwned": 4.9,
+          "percentChange": -0.42,
+          "percentOwned": 4.88,
           "percentStarted": 0.19
         },
         "proTeamId": 21,
@@ -963592,9 +963592,9 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0,
-          "date": 1797395420393,
+          "date": 1797399020680,
           "leagueType": 0,
-          "percentChange": -0.02,
+          "percentChange": -0.03,
           "percentOwned": 4.76,
           "percentStarted": 0.48
         },
@@ -964217,11 +964217,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.04,
-          "date": 1797395419592,
+          "date": 1797399019895,
           "leagueType": 0,
           "percentChange": -0.03,
           "percentOwned": 4.75,
-          "percentStarted": 3.57
+          "percentStarted": 3.56
         },
         "proTeamId": 10,
         "rankings": {
@@ -965848,10 +965848,10 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.04,
-          "date": 1797395420429,
+          "date": 1797399020727,
           "leagueType": 0,
-          "percentChange": -0.38,
-          "percentOwned": 4.71,
+          "percentChange": -0.4,
+          "percentOwned": 4.69,
           "percentStarted": 0.2
         },
         "proTeamId": 19,
@@ -967094,11 +967094,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.05,
-          "date": 1797395421617,
+          "date": 1797399021829,
           "leagueType": 0,
-          "percentChange": -0.09,
+          "percentChange": -0.1,
           "percentOwned": 4.58,
-          "percentStarted": 1.45
+          "percentStarted": 1.44
         },
         "proTeamId": 3,
         "rankings": {
@@ -967739,11 +967739,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.01,
-          "date": 1797395421431,
+          "date": 1797399021661,
           "leagueType": 0,
           "percentChange": 0.01,
           "percentOwned": 4.52,
-          "percentStarted": 1.87
+          "percentStarted": 1.85
         },
         "proTeamId": 5,
         "rankings": {
@@ -968596,10 +968596,10 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.19,
-          "date": 1797395419526,
+          "date": 1797399019828,
           "leagueType": 0,
-          "percentChange": -0.26,
-          "percentOwned": 4.47,
+          "percentChange": -0.27,
+          "percentOwned": 4.45,
           "percentStarted": 0.08
         },
         "proTeamId": 0,
@@ -968812,7 +968812,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.12,
-          "date": 1797395421040,
+          "date": 1797399021294,
           "leagueType": 0,
           "percentChange": -0.02,
           "percentOwned": 4.38,
@@ -970331,7 +970331,7 @@
           "auctionValueAverageChange": -0.15,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.3,
-          "date": 1797388220237,
+          "date": 1797399020124,
           "leagueType": 0,
           "percentChange": -0.01,
           "percentOwned": 4.16,
@@ -971892,7 +971892,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.18,
-          "date": 1797395420863,
+          "date": 1797399021123,
           "leagueType": 0,
           "percentChange": -0.02,
           "percentOwned": 3.84,
@@ -974046,11 +974046,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.08,
-          "date": 1797395419532,
+          "date": 1797399019831,
           "leagueType": 0,
           "percentChange": -0.02,
           "percentOwned": 3.6,
-          "percentStarted": 1.42
+          "percentStarted": 1.41
         },
         "proTeamId": 23,
         "rankings": {
@@ -976093,7 +976093,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.3,
-          "date": 1797395422105,
+          "date": 1797399022320,
           "leagueType": 0,
           "percentChange": 0.08,
           "percentOwned": 3.47,
@@ -977593,7 +977593,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.03,
-          "date": 1797388220905,
+          "date": 1797399020755,
           "leagueType": 0,
           "percentChange": -0.01,
           "percentOwned": 3.47,
@@ -979713,7 +979713,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.11,
-          "date": 1797395420148,
+          "date": 1797399020433,
           "leagueType": 0,
           "percentChange": -0.09,
           "percentOwned": 3.36,
@@ -980447,7 +980447,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.37,
-          "date": 1797395420943,
+          "date": 1797399021191,
           "leagueType": 0,
           "percentChange": -0.01,
           "percentOwned": 3.27,
@@ -983664,7 +983664,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.01,
-          "date": 1797395421128,
+          "date": 1797399021377,
           "leagueType": 0,
           "percentChange": -0.06,
           "percentOwned": 3.01,
@@ -987200,7 +987200,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.27,
-          "date": 1797395421846,
+          "date": 1797399022049,
           "leagueType": 0,
           "percentChange": -0.03,
           "percentOwned": 2.87,
@@ -988802,7 +988802,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 1.09,
-          "date": 1797395418888,
+          "date": 1797399019197,
           "leagueType": 0,
           "percentChange": -0.01,
           "percentOwned": 2.8,
@@ -990790,7 +990790,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.42,
-          "date": 1797391821468,
+          "date": 1797399021894,
           "leagueType": 0,
           "percentChange": -0.02,
           "percentOwned": 2.79,
@@ -993482,7 +993482,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0,
-          "date": 1797395419520,
+          "date": 1797399019818,
           "leagueType": 0,
           "percentChange": -0.09,
           "percentOwned": 2.73,
@@ -995063,7 +995063,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 2.44,
-          "date": 1797395420622,
+          "date": 1797399020917,
           "leagueType": 0,
           "percentChange": -0.05,
           "percentOwned": 2.67,
@@ -996035,7 +996035,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.94,
-          "date": 1797395420199,
+          "date": 1797399020487,
           "leagueType": 0,
           "percentChange": -0.03,
           "percentOwned": 2.58,
@@ -996411,11 +996411,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.01,
-          "date": 1797395421073,
+          "date": 1797399021329,
           "leagueType": 0,
           "percentChange": -0.05,
           "percentOwned": 2.56,
-          "percentStarted": 0.18
+          "percentStarted": 0.17
         },
         "proTeamId": 10,
         "rankings": {
@@ -997614,7 +997614,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.04,
-          "date": 1797391820591,
+          "date": 1797399020872,
           "leagueType": 0,
           "percentChange": -0.02,
           "percentOwned": 2.45,
@@ -1002454,10 +1002454,10 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.04,
-          "date": 1797395421058,
+          "date": 1797399021311,
           "leagueType": 0,
-          "percentChange": 0.07,
-          "percentOwned": 2.35,
+          "percentChange": 0.09,
+          "percentOwned": 2.36,
           "percentStarted": 0.3
         },
         "proTeamId": 27,
@@ -1005517,7 +1005517,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.02,
-          "date": 1797395420669,
+          "date": 1797399020982,
           "leagueType": 0,
           "percentChange": 0.04,
           "percentOwned": 2.2,
@@ -1008305,7 +1008305,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.28,
-          "date": 1797395421688,
+          "date": 1797399021906,
           "leagueType": 0,
           "percentChange": 0,
           "percentOwned": 1.99,
@@ -1012933,7 +1012933,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.26,
-          "date": 1797395421444,
+          "date": 1797399021672,
           "leagueType": 0,
           "percentChange": -0.04,
           "percentOwned": 1.94,
@@ -1014072,7 +1014072,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.01,
-          "date": 1797395418869,
+          "date": 1797399019181,
           "leagueType": 0,
           "percentChange": -0.01,
           "percentOwned": 1.92,
@@ -1016224,7 +1016224,7 @@
           "auctionValueAverageChange": -0.01,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.09,
-          "date": 1797391818976,
+          "date": 1797399019223,
           "leagueType": 0,
           "percentChange": -0.01,
           "percentOwned": 1.82,
@@ -1018352,7 +1018352,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.14,
-          "date": 1797395418899,
+          "date": 1797399019203,
           "leagueType": 0,
           "percentChange": -0.01,
           "percentOwned": 1.68,
@@ -1021559,7 +1021559,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.02,
-          "date": 1797395418959,
+          "date": 1797399019261,
           "leagueType": 0,
           "percentChange": -0.02,
           "percentOwned": 1.63,
@@ -1023829,11 +1023829,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.02,
-          "date": 1797395421089,
+          "date": 1797399021344,
           "leagueType": 0,
           "percentChange": -0.11,
-          "percentOwned": 1.5,
-          "percentStarted": 0.32
+          "percentOwned": 1.49,
+          "percentStarted": 0.31
         },
         "proTeamId": 10,
         "rankings": {
@@ -1028542,7 +1028542,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.04,
-          "date": 1797395421029,
+          "date": 1797399021283,
           "leagueType": 0,
           "percentChange": -0.01,
           "percentOwned": 1.38,
@@ -1033605,7 +1033605,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.28,
-          "date": 1797395419676,
+          "date": 1797399019981,
           "leagueType": 0,
           "percentChange": 0,
           "percentOwned": 1.18,
@@ -1035086,7 +1035086,7 @@
           "auctionValueAverageChange": -0.06,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.59,
-          "date": 1797388220614,
+          "date": 1797399020479,
           "leagueType": 0,
           "percentChange": 0,
           "percentOwned": 1.14,
@@ -1035843,7 +1035843,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.83,
-          "date": 1797395419580,
+          "date": 1797399019884,
           "leagueType": 0,
           "percentChange": -0.03,
           "percentOwned": 1.13,
@@ -1036845,7 +1036845,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.08,
-          "date": 1797395421892,
+          "date": 1797399022117,
           "leagueType": 0,
           "percentChange": -0.01,
           "percentOwned": 1.09,
@@ -1039458,7 +1039458,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.05,
-          "date": 1797363020844,
+          "date": 1797399019719,
           "leagueType": 0,
           "percentChange": 0,
           "percentOwned": 1.05,
@@ -1041030,7 +1041030,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0,
-          "date": 1797395420888,
+          "date": 1797399021145,
           "leagueType": 0,
           "percentChange": 0,
           "percentOwned": 1.01,
@@ -1045830,7 +1045830,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.16,
-          "date": 1797395421327,
+          "date": 1797399021556,
           "leagueType": 0,
           "percentChange": -0.01,
           "percentOwned": 0.97,
@@ -1047894,7 +1047894,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.34,
-          "date": 1797395421551,
+          "date": 1797399021785,
           "leagueType": 0,
           "percentChange": -0.04,
           "percentOwned": 0.93,
@@ -1050306,7 +1050306,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.03,
-          "date": 1797395420344,
+          "date": 1797399020622,
           "leagueType": 0,
           "percentChange": 0,
           "percentOwned": 0.88,
@@ -1050855,7 +1050855,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.03,
-          "date": 1797395421191,
+          "date": 1797399021436,
           "leagueType": 0,
           "percentChange": -0.01,
           "percentOwned": 0.87,
@@ -1052284,7 +1052284,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.06,
-          "date": 1797391819399,
+          "date": 1797399019628,
           "leagueType": 0,
           "percentChange": -0.01,
           "percentOwned": 0.81,
@@ -1056048,7 +1056048,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0,
-          "date": 1797391821441,
+          "date": 1797399021872,
           "leagueType": 0,
           "percentChange": -0.01,
           "percentOwned": 0.71,
@@ -1057411,7 +1057411,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.03,
-          "date": 1797395421009,
+          "date": 1797399021267,
           "leagueType": 0,
           "percentChange": -0.01,
           "percentOwned": 0.68,
@@ -1058036,7 +1058036,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.06,
-          "date": 1797391819294,
+          "date": 1797399019524,
           "leagueType": 0,
           "percentChange": 0,
           "percentOwned": 0.64,
@@ -1061049,7 +1061049,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0.54,
-          "date": 1797391820902,
+          "date": 1797399021308,
           "leagueType": 0,
           "percentChange": 0,
           "percentOwned": 0.62,
@@ -1062885,7 +1062885,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.08,
-          "date": 1797359422486,
+          "date": 1797399022309,
           "leagueType": 0,
           "percentChange": 0,
           "percentOwned": 0.58,
@@ -1067019,11 +1067019,11 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.02,
-          "date": 1797395420286,
+          "date": 1797399020574,
           "leagueType": 0,
           "percentChange": -0.07,
           "percentOwned": 0.53,
-          "percentStarted": 0.21
+          "percentStarted": 0.2
         },
         "proTeamId": 3,
         "rankings": {
@@ -1068824,7 +1068824,7 @@
           "auctionValueAverageChange": -0.01,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.07,
-          "date": 1797395421869,
+          "date": 1797399022078,
           "leagueType": 0,
           "percentChange": 0,
           "percentOwned": 0.52,
@@ -1073418,7 +1073418,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": 0,
-          "date": 1797395421741,
+          "date": 1797399021961,
           "leagueType": 0,
           "percentChange": -0.01,
           "percentOwned": 0.45,
@@ -1074333,7 +1074333,7 @@
         "injuryStatus": "ACTIVE",
         "jersey": "29",
         "lastName": "James",
-        "lastNewsDate": 1796779976000,
+        "lastNewsDate": 1797395524000,
         "ownership": {
           "activityLevel": null,
           "auctionValueAverage": 0,
@@ -1075497,7 +1075497,7 @@
           "auctionValueAverageChange": 0,
           "averageDraftPosition": 170,
           "averageDraftPositionPercentChange": -0.02,
-          "date": 1797388221303,
+          "date": 1797399021103,
           "leagueType": 0,
           "percentChange": 0,
           "percentOwned": 0.42,
@@ -1102915,420 +1102915,420 @@
         "pos": "RB",
         "team": "TB",
         "status": null,
-        "count": 3501909
+        "count": 4166937
       },
       {
         "name": "Raheim Sanders",
         "pos": "RB",
         "team": "CLE",
         "status": null,
-        "count": 1617840
+        "count": 1691296
       },
       {
         "name": "Josh Williams",
         "pos": "RB",
         "team": "TB",
         "status": null,
-        "count": 1036602
+        "count": 1242621
       },
       {
         "name": "Cade Otton",
         "pos": "TE",
         "team": "TB",
         "status": null,
-        "count": 824646
+        "count": 863316
       },
       {
         "name": "Ted Hurst III",
         "pos": "WR",
         "team": "TB",
         "status": null,
-        "count": 787182
+        "count": 848172
       },
       {
         "name": "Tommy Tremble",
         "pos": "TE",
         "team": "CAR",
         "status": null,
-        "count": 477152
+        "count": 507296
       },
       {
         "name": "Quentin Johnston",
         "pos": "WR",
         "team": "LAC",
         "status": null,
-        "count": 448784
+        "count": 480732
       },
       {
         "name": "Jason Sanders",
         "pos": "K",
         "team": "NYJ",
         "status": null,
-        "count": 434925
+        "count": 457260
       },
       {
         "name": "Washington Commanders",
         "pos": "DEF",
         "team": "WAS",
         "status": null,
-        "count": 360038
+        "count": 380891
       },
       {
         "name": "Isiah Pacheco",
         "pos": "RB",
         "team": "DET",
         "status": null,
-        "count": 291784
+        "count": 297184
       },
       {
         "name": "Pat Bryant",
         "pos": "WR",
         "team": "DEN",
         "status": null,
-        "count": 233832
+        "count": 243968
       },
       {
         "name": "Xavier Hutchinson",
         "pos": "WR",
         "team": "HOU",
         "status": null,
-        "count": 226177
+        "count": 236873
       },
       {
         "name": "Tyler Higbee",
         "pos": "TE",
         "team": "LAR",
         "status": null,
-        "count": 224217
+        "count": 234234
       },
       {
         "name": "Tampa Bay Buccaneers",
         "pos": "DEF",
         "team": "TB",
         "status": null,
-        "count": 215210
+        "count": 225195
       },
       {
         "name": "Jonnu Smith",
         "pos": "TE",
         "team": "GB",
         "status": null,
-        "count": 168994
+        "count": 185472
       },
       {
         "name": "Shedeur Sanders",
         "pos": "QB",
         "team": "CLE",
         "status": null,
-        "count": 156488
+        "count": 160952
       },
       {
         "name": "Justice Hill",
         "pos": "RB",
         "team": "BAL",
         "status": null,
-        "count": 147330
+        "count": 156042
       },
       {
         "name": "Green Bay Packers",
         "pos": "DEF",
         "team": "GB",
         "status": null,
-        "count": 140953
+        "count": 146528
       },
       {
         "name": "Spencer Rattler",
         "pos": "QB",
         "team": "NO",
         "status": null,
-        "count": 119000
+        "count": 123480
       },
       {
         "name": "Kaelon Black",
         "pos": "RB",
         "team": "SF",
         "status": null,
-        "count": 106736
+        "count": 112875
       },
       {
         "name": "Khalil Shakir",
         "pos": "WR",
         "team": "BUF",
         "status": null,
-        "count": 104949
+        "count": 110331
       },
       {
         "name": "San Francisco 49ers",
         "pos": "DEF",
         "team": "SF",
         "status": null,
-        "count": 103686
+        "count": 106590
       },
       {
         "name": "Omar Cooper Jr.",
         "pos": "WR",
         "team": "NYJ",
         "status": null,
-        "count": 95736
+        "count": 99432
       },
       {
         "name": "New York Jets",
         "pos": "DEF",
         "team": "NYJ",
         "status": null,
-        "count": 90552
+        "count": 96384
       },
       {
         "name": "Emanuel Wilson",
         "pos": "RB",
         "team": "SEA",
         "status": null,
-        "count": 88929
+        "count": 95247
       },
       {
         "name": "Matthew Stafford",
         "pos": "QB",
         "team": "LAR",
         "status": null,
-        "count": 88317
+        "count": 91665
       },
       {
         "name": "Jordan Addison",
         "pos": "WR",
         "team": "MIN",
         "status": null,
-        "count": 83349
+        "count": 86868
       },
       {
         "name": "Gunnar Helm",
         "pos": "TE",
         "team": "TEN",
         "status": null,
-        "count": 78764
+        "count": 80983
       },
       {
         "name": "Geno Smith",
         "pos": "QB",
         "team": "NYJ",
         "status": null,
-        "count": 74624
+        "count": 77160
       },
       {
         "name": "Jacory Croskey-Merritt",
         "pos": "RB",
         "team": "WAS",
         "status": null,
-        "count": 72027
+        "count": 74889
       },
       {
         "name": "Anthony Gould",
         "pos": "WR",
         "team": "IND",
         "status": null,
-        "count": 64092
+        "count": 68362
       },
       {
         "name": "Houston Texans",
         "pos": "DEF",
         "team": "HOU",
         "status": null,
-        "count": 61655
-      },
-      {
-        "name": "Brenton Strange",
-        "pos": "TE",
-        "team": "JAX",
-        "status": null,
-        "count": 61335
+        "count": 65205
       },
       {
         "name": "Colby Parkinson",
         "pos": "TE",
         "team": "LAR",
         "status": null,
-        "count": 58830
+        "count": 60816
+      },
+      {
+        "name": "Brenton Strange",
+        "pos": "TE",
+        "team": "JAX",
+        "status": null,
+        "count": 59085
       },
       {
         "name": "Bryce Young",
         "pos": "QB",
         "team": "CAR",
         "status": null,
-        "count": 56212
-      },
-      {
-        "name": "Seattle Seahawks",
-        "pos": "DEF",
-        "team": "SEA",
-        "status": null,
-        "count": 56060
+        "count": 58152
       },
       {
         "name": "Sam Darnold",
         "pos": "QB",
         "team": "SEA",
         "status": null,
-        "count": 56013
+        "count": 57480
+      },
+      {
+        "name": "Seattle Seahawks",
+        "pos": "DEF",
+        "team": "SEA",
+        "status": null,
+        "count": 57368
       },
       {
         "name": "Caleb Douglas",
         "pos": "WR",
         "team": "MIA",
         "status": "Questionable",
-        "count": 52736
+        "count": 55456
       },
       {
         "name": "Kyle Pitts Sr.",
         "pos": "TE",
         "team": "ATL",
         "status": null,
-        "count": 51821
-      },
-      {
-        "name": "Tre Tucker",
-        "pos": "WR",
-        "team": "LV",
-        "status": null,
-        "count": 50142
+        "count": 54348
       },
       {
         "name": "Quinn Ewers",
         "pos": "QB",
         "team": "JAX",
         "status": null,
-        "count": 47367
+        "count": 53937
+      },
+      {
+        "name": "Tre Tucker",
+        "pos": "WR",
+        "team": "LV",
+        "status": null,
+        "count": 51318
       },
       {
         "name": "RJ Harvey",
         "pos": "RB",
         "team": "DEN",
         "status": null,
-        "count": 47036
+        "count": 49420
       },
       {
         "name": "Pittsburgh Steelers",
         "pos": "DEF",
         "team": "PIT",
         "status": null,
-        "count": 45159
-      },
-      {
-        "name": "Adonai Mitchell",
-        "pos": "WR",
-        "team": "NYJ",
-        "status": null,
-        "count": 44304
+        "count": 46917
       },
       {
         "name": "Brandon Aubrey",
         "pos": "K",
         "team": "DAL",
         "status": null,
-        "count": 44093
+        "count": 46655
       },
       {
         "name": "Samaje Perine",
         "pos": "RB",
         "team": "CIN",
         "status": null,
-        "count": 43944
+        "count": 46476
+      },
+      {
+        "name": "Adonai Mitchell",
+        "pos": "WR",
+        "team": "NYJ",
+        "status": null,
+        "count": 46336
       },
       {
         "name": "Davante Adams",
         "pos": "WR",
         "team": "LAR",
         "status": "IR",
-        "count": 42792
-      },
-      {
-        "name": "New York Giants",
-        "pos": "DEF",
-        "team": "NYG",
-        "status": null,
-        "count": 41396
+        "count": 45976
       },
       {
         "name": "Jeremiyah Love",
         "pos": "RB",
         "team": "ARI",
         "status": "IR",
-        "count": 41015
+        "count": 43380
       },
       {
-        "name": "Bo Nix",
-        "pos": "QB",
-        "team": "DEN",
+        "name": "New York Giants",
+        "pos": "DEF",
+        "team": "NYG",
         "status": null,
-        "count": 37518
-      },
-      {
-        "name": "Jakobi Meyers",
-        "pos": "WR",
-        "team": "JAX",
-        "status": null,
-        "count": 37068
+        "count": 43076
       },
       {
         "name": "New Orleans Saints",
         "pos": "DEF",
         "team": "NO",
         "status": null,
-        "count": 36020
+        "count": 39735
+      },
+      {
+        "name": "Bo Nix",
+        "pos": "QB",
+        "team": "DEN",
+        "status": null,
+        "count": 39576
+      },
+      {
+        "name": "Jakobi Meyers",
+        "pos": "WR",
+        "team": "JAX",
+        "status": null,
+        "count": 37098
       },
       {
         "name": "Cleveland Browns",
         "pos": "DEF",
         "team": "CLE",
         "status": null,
-        "count": 35070
-      },
-      {
-        "name": "KC Concepcion Jr.",
-        "pos": "WR",
-        "team": "CLE",
-        "status": null,
-        "count": 34254
+        "count": 35749
       },
       {
         "name": "Jayden Daniels",
         "pos": "QB",
         "team": "WAS",
         "status": null,
-        "count": 33992
+        "count": 35336
+      },
+      {
+        "name": "KC Concepcion Jr.",
+        "pos": "WR",
+        "team": "CLE",
+        "status": null,
+        "count": 35037
       },
       {
         "name": "Ameer Abdullah",
         "pos": "RB",
         "team": "JAX",
         "status": null,
-        "count": 32112
+        "count": 30912
       },
       {
         "name": "Konata Mumpfield",
         "pos": "WR",
         "team": "LAR",
         "status": null,
-        "count": 28386
-      },
-      {
-        "name": "Dylan Sampson",
-        "pos": "RB",
-        "team": "CLE",
-        "status": null,
-        "count": 27610
+        "count": 29448
       },
       {
         "name": "Baltimore Ravens",
         "pos": "DEF",
         "team": "BAL",
         "status": null,
-        "count": 27522
+        "count": 29028
       },
       {
         "name": "Jonathon Brooks",
         "pos": "RB",
         "team": "CAR",
         "status": null,
-        "count": 27386
+        "count": 28658
+      },
+      {
+        "name": "Andy Dalton",
+        "pos": "QB",
+        "team": "ATL",
+        "status": null,
+        "count": 28526
       }
     ],
     "drops": [
@@ -1103337,280 +1103337,280 @@
         "pos": "RB",
         "team": "DET",
         "status": "Out",
-        "count": 1373778
+        "count": 1455146
       },
       {
         "name": "Chris Rodriguez Jr.",
         "pos": "RB",
         "team": "JAX",
         "status": "Out",
-        "count": 719856
+        "count": 764019
       },
       {
         "name": "Tucker Kraft",
         "pos": "TE",
         "team": "GB",
         "status": "Out",
-        "count": 471696
+        "count": 488304
       },
       {
         "name": "Cleveland Browns",
         "pos": "DEF",
         "team": "CLE",
         "status": null,
-        "count": 365960
+        "count": 385651
       },
       {
         "name": "Las Vegas Raiders",
         "pos": "DEF",
         "team": "LV",
         "status": null,
-        "count": 335778
+        "count": 347898
       },
       {
         "name": "Brenton Strange",
         "pos": "TE",
         "team": "JAX",
         "status": null,
-        "count": 303147
+        "count": 320958
       },
       {
         "name": "Devin Singletary",
         "pos": "RB",
         "team": "NYG",
         "status": null,
-        "count": 298962
+        "count": 317223
       },
       {
         "name": "Fernando Mendoza",
         "pos": "QB",
         "team": "LV",
         "status": null,
-        "count": 286976
+        "count": 298832
       },
       {
         "name": "Joe Milton",
         "pos": "QB",
         "team": "PHI",
         "status": null,
-        "count": 240348
+        "count": 248964
       },
       {
         "name": "Jacksonville Jaguars",
         "pos": "DEF",
         "team": "JAX",
         "status": null,
-        "count": 234504
+        "count": 248484
       },
       {
         "name": "Isiah Pacheco",
         "pos": "RB",
         "team": "DET",
         "status": null,
-        "count": 227176
+        "count": 243232
       },
       {
         "name": "Audric Estime",
         "pos": "RB",
         "team": "NO",
         "status": null,
-        "count": 222681
+        "count": 236343
       },
       {
         "name": "Sam Roush",
         "pos": "TE",
         "team": "CHI",
         "status": null,
-        "count": 211771
-      },
-      {
-        "name": "Darren Waller",
-        "pos": "TE",
-        "team": "CAR",
-        "status": "Out",
-        "count": 209709
+        "count": 223650
       },
       {
         "name": "AJ Barner",
         "pos": "TE",
         "team": "SEA",
         "status": null,
-        "count": 209214
+        "count": 219714
+      },
+      {
+        "name": "Darren Waller",
+        "pos": "TE",
+        "team": "CAR",
+        "status": "Out",
+        "count": 219042
       },
       {
         "name": "Michael Mayer",
         "pos": "TE",
         "team": "LV",
         "status": null,
-        "count": 183447
-      },
-      {
-        "name": "Emmett Johnson",
-        "pos": "RB",
-        "team": "KC",
-        "status": null,
-        "count": 177264
+        "count": 194904
       },
       {
         "name": "Konata Mumpfield",
         "pos": "WR",
         "team": "LAR",
         "status": null,
-        "count": 174915
+        "count": 188703
+      },
+      {
+        "name": "Emmett Johnson",
+        "pos": "RB",
+        "team": "KC",
+        "status": null,
+        "count": 187119
       },
       {
         "name": "Malachi Fields",
         "pos": "WR",
         "team": "NYG",
         "status": null,
-        "count": 173310
+        "count": 183530
       },
       {
         "name": "Chase McLaughlin",
         "pos": "K",
         "team": "TB",
         "status": null,
-        "count": 163512
+        "count": 169648
       },
       {
         "name": "Emanuel Wilson",
         "pos": "RB",
         "team": "SEA",
         "status": null,
-        "count": 143361
+        "count": 155448
       },
       {
         "name": "Tank Dell",
         "pos": "WR",
         "team": "HOU",
         "status": null,
-        "count": 141744
+        "count": 151712
       },
       {
         "name": "Eli Raridon",
         "pos": "TE",
         "team": "NE",
         "status": null,
-        "count": 139272
+        "count": 146013
       },
       {
         "name": "Matt Gay",
         "pos": "K",
         "team": "LV",
         "status": null,
-        "count": 130660
+        "count": 137475
       },
       {
         "name": "Treylon Burks",
         "pos": "WR",
         "team": "WAS",
         "status": null,
-        "count": 128471
+        "count": 136353
       },
       {
         "name": "Mark Andrews",
         "pos": "TE",
         "team": "BAL",
         "status": null,
-        "count": 123597
-      },
-      {
-        "name": "Tyler Bass",
-        "pos": "K",
-        "team": "BUF",
-        "status": null,
-        "count": 119425
-      },
-      {
-        "name": "Chicago Bears",
-        "pos": "DEF",
-        "team": "CHI",
-        "status": null,
-        "count": 117373
-      },
-      {
-        "name": "Jake Bates",
-        "pos": "K",
-        "team": "DET",
-        "status": null,
-        "count": 116224
-      },
-      {
-        "name": "Detroit Lions",
-        "pos": "DEF",
-        "team": "DET",
-        "status": null,
-        "count": 116073
+        "count": 129492
       },
       {
         "name": "Corey Kiner",
         "pos": "RB",
         "team": "NE",
         "status": null,
-        "count": 115752
+        "count": 125112
+      },
+      {
+        "name": "Jake Bates",
+        "pos": "K",
+        "team": "DET",
+        "status": null,
+        "count": 122400
+      },
+      {
+        "name": "Chicago Bears",
+        "pos": "DEF",
+        "team": "CHI",
+        "status": null,
+        "count": 121954
+      },
+      {
+        "name": "Tyler Bass",
+        "pos": "K",
+        "team": "BUF",
+        "status": null,
+        "count": 121290
+      },
+      {
+        "name": "Detroit Lions",
+        "pos": "DEF",
+        "team": "DET",
+        "status": null,
+        "count": 120807
       },
       {
         "name": "Alvin Kamara",
         "pos": "RB",
         "team": "NO",
         "status": null,
-        "count": 112712
+        "count": 119480
       },
       {
         "name": "Cairo Santos",
         "pos": "K",
         "team": "CHI",
         "status": null,
-        "count": 108794
+        "count": 115143
       },
       {
         "name": "Tank Bigsby",
         "pos": "RB",
         "team": "PHI",
         "status": null,
-        "count": 106981
+        "count": 114030
       },
       {
         "name": "Devaughn Vele",
         "pos": "WR",
         "team": "NO",
         "status": null,
-        "count": 90671
+        "count": 96103
       },
       {
         "name": "Shedeur Sanders",
         "pos": "QB",
         "team": "CLE",
         "status": null,
-        "count": 89296
+        "count": 94496
       },
       {
-        "name": "David Montgomery",
-        "pos": "RB",
-        "team": "HOU",
-        "status": "IR",
-        "count": 86472
+        "name": "Jordyn Tyson",
+        "pos": "WR",
+        "team": "NO",
+        "status": null,
+        "count": 91288
       },
       {
         "name": "Ryan Flournoy",
         "pos": "WR",
         "team": "DAL",
         "status": null,
-        "count": 86152
+        "count": 90584
+      },
+      {
+        "name": "David Montgomery",
+        "pos": "RB",
+        "team": "HOU",
+        "status": "IR",
+        "count": 89508
       },
       {
         "name": "Jerry Jeudy",
         "pos": "WR",
         "team": "CLE",
         "status": null,
-        "count": 85392
-      },
-      {
-        "name": "Kirk Cousins",
-        "pos": "QB",
-        "team": "MIN",
-        "status": null,
-        "count": 83016
+        "count": 89460
       }
     ]
   },
